@@ -14,7 +14,7 @@
 
 .viewer-button-short{display:none}.export-viewer-btn{border:1px solid var(--border)}.export-viewer-btn:hover{color:var(--primary)}.station-label{cursor:pointer}.export-preview{height:168px}.station-hit:focus-visible{outline:none}.station-hit:focus-visible .station-ring{stroke-width:4.5}@media(max-width:1050px){.viewer-button-long{display:none}.viewer-button-short{display:inline}}@media(max-width:720px){.export-viewer-btn{height:37px;font-size:12px;padding:0 7px;gap:4px}.export-viewer-btn i{width:16px;height:16px}.topbar .brand-name{font-size:15px}.topbar .brand{gap:6px}.topbar .top-actions{gap:3px}}@media(max-width:400px){.topbar .brand-name{display:none}}
 
-/* Smooth, restrained interface motion; no repeated animation during a map drag. */
+
 :root{--motion-ease:cubic-bezier(.2,.75,.25,1);--motion-exit:cubic-bezier(.45,0,.75,.3)}
 body,.topbar,.sidebar,.map-surface,.modal,.dropdown,.search-wrap,.coord-tile{transition:background-color 180ms ease,border-color 180ms ease,color 180ms ease}
 .btn,.icon-btn,.zoom-tools button,.row-action,.line-row,.station-row,.segmented button{transition:background-color 160ms ease,color 160ms ease,border-color 160ms ease,box-shadow 160ms ease,transform 140ms var(--motion-ease)}
@@ -40,7 +40,7 @@ body,.topbar,.sidebar,.map-surface,.modal,.dropdown,.search-wrap,.coord-tile{tra
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 
-/* Refined night palette: legible labels, quiet grid, luminous but restrained controls. */
+
 .topbar{background:var(--topbar,var(--panel))}
 [data-theme=dark] .map-surface{border-color:#2c394a;box-shadow:0 8px 30px #050a132e}
 [data-theme=dark] .btn.primary{color:#fff;background:#6959e8;box-shadow:0 4px 14px #0004,inset 0 1px #ffffff20}
@@ -56,7 +56,7 @@ body,.topbar,.sidebar,.map-surface,.modal,.dropdown,.search-wrap,.coord-tile{tra
 [data-theme=dark] input::placeholder{color:#8d9cb2}
 
 
-/* Map targets remain easy to select, even on thin or dashed tracks. */
+
 .route-hit,.route-target,.station-hit,.station-label{cursor:pointer}
 .route-visible{transition:filter 150ms ease}
 .route-hit:hover .route-visible,.route-hit:focus-visible .route-visible{filter:brightness(1.18)}
@@ -66,7 +66,7 @@ body,.topbar,.sidebar,.map-surface,.modal,.dropdown,.search-wrap,.coord-tile{tra
 button.legend-filter{padding:0;border-radius:4px;font-family:inherit;text-align:left;transition:opacity 180ms ease,color 150ms ease}
 button.legend-filter:hover,button.legend-filter:focus-visible{color:var(--ink);opacity:1}
 button.legend-filter[aria-pressed=true]{color:var(--ink)}
-/* Inter-station walking connections */
+
 .legend-transfer{display:inline-flex;align-items:center;justify-content:center;width:26px;height:14px;flex-shrink:0;color:var(--sub)}
 .legend-transfer svg{width:25px;height:14px}
 .transfer-pick-banner{position:absolute;z-index:12;top:68px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:11px;width:max-content;max-width:calc(100% - 32px);padding:11px 12px;border:1px solid var(--border);border-radius:13px;background:var(--panel);box-shadow:var(--shadow)}
@@ -82,16 +82,16 @@ button.legend-filter[aria-pressed=true]{color:var(--ink)}
 @media(max-width:720px){.transfer-pick-banner{top:59px;padding:8px;gap:7px;max-width:calc(100% - 24px)}.transfer-pick-icon{width:29px;height:29px}.transfer-pick-text strong{font-size:12px}.transfer-pick-text small{font-size:10px}.transfer-pick-banner .btn{padding:0 7px}}
 
 
-.viewer-brand-title{min-width:0;display:flex;flex-direction:column;gap:2px}.viewer-brand-title strong{font-size:17px;letter-spacing:-.3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:41vw}.viewer-brand-title span{color:var(--muted);font-size:12px}.viewer-workspace{grid-template-columns:296px minmax(0,1fr)}.viewer-workspace.viewer-nav-hidden{grid-template-columns:minmax(0,1fr)}.viewer-nav-hidden .viewer-sidebar{display:none}.viewer-sidebar .side-intro{padding:21px 19px 15px}.viewer-sidebar .side-intro h1{font-size:21px}.viewer-sidebar .lines-section{padding-top:5px;max-height:39%}.viewer-sidebar .stations-section{padding-bottom:12px}.viewer-sidebar .station-main>i{color:var(--muted);width:16px;height:16px}.viewer-sidebar .station-main:hover>i{color:var(--primary)}.viewer-sidebar .search-wrap{margin-bottom:6px}.viewer-sidebar .station-main{padding:5px 5px 5px 2px}.viewer-sidebar .station-row{padding-right:3px}.viewer-sidebar .station-list{padding:0 3px}.viewer-main .map-top h2{font-size:24px}.viewer-main .map-subtitle{display:none}.viewer-main .map-footer{font-size:12px}.viewer-main .station-label{cursor:pointer}.station-hit:focus-visible{outline:none}.station-hit:focus-visible .station-ring{stroke-width:4.5}.viewer-card{position:absolute;z-index:8;right:65px;top:67px;width:min(325px,calc(100% - 95px));max-height:calc(100% - 103px);overflow:auto;scrollbar-width:thin;background:var(--panel);border:1px solid var(--border);box-shadow:0 10px 45px #14234124;border-radius:17px;padding:15px}.viewer-card-head{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;margin-bottom:13px}.viewer-card-head h3{font-size:21px;letter-spacing:-.5px;line-height:1.23;margin:3px 0 5px;overflow-wrap:anywhere}.viewer-card-head .icon-btn{width:32px;height:32px;flex-shrink:0}.viewer-station-status{font-size:12px;font-weight:650;color:var(--sub)}.viewer-station-status.building{color:var(--primary)}.viewer-photo{width:100%;aspect-ratio:16/9;background:var(--surface2);border:1px solid var(--border);overflow:hidden;border-radius:10px;margin-bottom:14px;display:grid;place-items:center}.viewer-photo img{width:100%;height:100%;object-fit:cover;display:block}.photo-unavailable{padding:14px;text-align:center;font-size:13px;color:var(--muted)}.card-section-title{font-size:12px;font-weight:700;letter-spacing:.1px;color:var(--sub);margin-bottom:8px}.viewer-coords{margin-bottom:14px}.coord-grid{display:grid;gap:6px}.coord-tile{min-width:0;background:var(--surface2);border-radius:9px;padding:9px 6px 10px;text-align:center}.coord-tile span{font-size:11px;font-weight:650;color:var(--muted);display:block;margin-bottom:4px}.coord-tile strong{font-size:clamp(12px,1.1vw,17px);font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.5px;overflow-wrap:anywhere}.copy-coords{width:100%;height:36px;margin-top:8px;font-size:13px}.copy-coords i{width:15px;height:15px}.viewer-line-chips{display:flex;flex-wrap:wrap;gap:7px}.viewer-line-chip{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:650;border:1px solid var(--border);border-radius:8px;padding:5px 8px;min-width:0;max-width:100%}.viewer-line-chip>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chip-dot{width:20px;height:20px;border-radius:5px;color:white;display:grid;place-items:center;flex-shrink:0;font-size:11px}.viewer-main .map-surface{isolation:isolate}.viewer-export-preview{height:180px}.viewer-controls{display:flex;align-items:center;gap:6px}.viewer-nav-toggle{display:flex}.viewer-empty{color:var(--muted);text-align:center;padding:20px}.viewer-main .map-inset{pointer-events:none}.viewer-main .map-surface .map-chip{max-width:calc(100vw - 220px)}.viewer-main .viewer-card[hidden]{display:none!important}.viewer-brand-title span{display:none}
+.viewer-brand-title{min-width:0;display:flex;flex-direction:column;gap:2px}.viewer-brand-title strong{font-size:17px;letter-spacing:-.3px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:41vw}.viewer-brand-title span{color:var(--muted);font-size:12px}.viewer-workspace{grid-template-columns:296px minmax(0,1fr)}.viewer-workspace.viewer-nav-hidden{grid-template-columns:minmax(0,1fr)}.viewer-nav-hidden .viewer-sidebar{display:none}.viewer-sidebar .side-intro{padding:21px 19px 15px}.viewer-sidebar .side-intro h1{font-size:21px}.viewer-sidebar .lines-section{padding-top:5px;max-height:39%}.viewer-sidebar .stations-section{padding-bottom:12px}.viewer-sidebar .station-main>i{color:var(--muted);width:16px;height:16px}.viewer-sidebar .station-main:hover>i{color:var(--primary)}.viewer-sidebar .search-wrap{margin-bottom:6px}.viewer-sidebar .station-main{padding:5px 5px 5px 2px}.viewer-sidebar .station-row{padding-right:3px}.viewer-sidebar .station-list{padding:0 3px}.viewer-main .map-top h2{font-size:24px}.viewer-main .map-subtitle{display:none}.viewer-main .map-footer{font-size:12px}.viewer-main .station-label{cursor:pointer}.station-hit:focus-visible{outline:none}.station-hit:focus-visible .station-ring{stroke-width:4.5}.viewer-card{position:absolute;z-index:8;right:65px;top:67px;width:min(325px,calc(100% - 95px));max-height:calc(100% - 103px);overflow:auto;scrollbar-width:thin;background:var(--panel);border:1px solid var(--border);box-shadow:0 10px 45px #14234124;border-radius:17px;padding:15px}.viewer-card-head{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;margin-bottom:13px}.viewer-card-head h3{font-size:21px;letter-spacing:-.5px;line-height:1.23;margin:3px 0 5px;overflow-wrap:anywhere}.viewer-card-head .icon-btn{width:32px;height:32px;flex-shrink:0}.viewer-station-status{font-size:12px;font-weight:650;color:var(--sub)}.viewer-station-status.building{color:var(--primary)}.viewer-photo{width:100%;aspect-ratio:16/9;background:var(--surface2);border:1px solid var(--border);overflow:hidden;border-radius:10px;margin-bottom:14px;display:grid;place-items:center}.viewer-photo img{width:100%;height:100%;object-fit:cover;display:block}.photo-unavailable{padding:14px;text-align:center;font-size:13px;color:var(--muted)}.card-section-title{font-size:12px;font-weight:700;letter-spacing:.1px;color:var(--sub);margin-bottom:8px}.viewer-coords{margin-bottom:14px}.coord-grid{display:grid;gap:6px}.coord-tile{min-width:0;background:var(--surface2);border-radius:9px;padding:9px 6px 10px;text-align:center}.coord-tile span{font-size:11px;font-weight:650;color:var(--muted);display:block;margin-bottom:4px}.coord-tile strong{font-size:clamp(12px,1.1vw,17px);font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.5px;overflow-wrap:anywhere}.viewer-line-chips{display:flex;flex-wrap:wrap;gap:7px}.viewer-line-chip{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:650;border:1px solid var(--border);border-radius:8px;padding:5px 8px;min-width:0;max-width:100%}.viewer-line-chip>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chip-dot{width:20px;height:20px;border-radius:5px;color:white;display:grid;place-items:center;flex-shrink:0;font-size:11px}.viewer-main .map-surface{isolation:isolate}.viewer-export-preview{height:180px}.viewer-controls{display:flex;align-items:center;gap:6px}.viewer-nav-toggle{display:grid;place-items:center;padding:0}.viewer-empty{color:var(--muted);text-align:center;padding:20px}.viewer-main .map-inset{pointer-events:none}.viewer-main .map-surface .map-chip{max-width:calc(100vw - 220px)}.viewer-main .viewer-card[hidden]{display:none!important}.viewer-brand-title span{display:none}
 @media(max-width:1050px){.viewer-workspace{grid-template-columns:255px minmax(0,1fr)}.viewer-card{width:min(300px,calc(100% - 85px))}.viewer-brand-title strong{max-width:34vw}}
 @media(max-width:720px){.viewer-workspace{display:flex;height:auto}.viewer-sidebar{order:1;min-height:240px}.viewer-sidebar .side-intro{display:none}.viewer-sidebar .lines-section{max-height:180px}.viewer-sidebar .stations-section{max-height:390px}.viewer-main{order:0;height:74dvh;min-height:430px}.viewer-main .map-top h2{font-size:18px}.viewer-brand-title strong{font-size:15px;max-width:33vw}.viewer-main .map-top .icon-btn{width:34px;height:34px}.viewer-main .map-actions{gap:3px}.viewer-card{right:49px;left:8px;top:48px;width:auto;max-height:calc(100% - 103px);border-radius:12px;padding:11px}.viewer-card-head h3{font-size:18px}.viewer-photo{aspect-ratio:2.4;margin-bottom:9px}.coord-tile{padding:7px 4px}.coord-tile strong{font-size:14px}.viewer-card-head{margin-bottom:8px}.viewer-coords{margin-bottom:9px}.topbar .viewer-brand-title{flex:1}.top-actions .viewer-export-btn{height:36px;padding:0 8px}.top-actions .viewer-export-btn span{font-size:12px}.viewer-main .map-footer{font-size:10px}}
-/* Station-centered conversational bubble. */
+
 .viewer-card{right:auto;left:0;top:0;width:min(304px,calc(100% - 24px));max-height:none;overflow:visible;padding:0;border-radius:15px;box-shadow:0 10px 34px #14234126;transform-origin:var(--tail-x,50%) bottom;z-index:9}
 [data-theme=dark] .viewer-card{background:var(--card-bg);border-color:var(--card-border);box-shadow:var(--card-shadow)}
-[data-theme=dark] .viewer-card .coord-tile,[data-theme=dark] .viewer-card .coordinate-copy{background:#2a384c}
+[data-theme=dark] .viewer-card .coord-tile,[data-theme=dark] .viewer-card .photo-toggle{background:#2a384c}
 [data-theme=dark] .viewer-line-chip{border-color:#415169;background:#253246}
 [data-theme=dark] .viewer-photo{border-color:#415169;background:#172130}
-.viewer-card-inner{max-height:var(--card-max-height,432px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;position:relative;z-index:1;background:var(--card-bg,var(--panel));border-radius:14px;padding:13px}
+.viewer-card-inner{max-height:none;overflow:visible;position:relative;z-index:1;background:var(--card-bg,var(--panel));border-radius:14px;padding:13px}
 .viewer-card::after{content:"";position:absolute;left:calc(var(--tail-x,50%) - 6px);bottom:-7px;width:12px;height:12px;background:var(--card-bg,var(--panel));border-right:1px solid var(--card-border,var(--border));border-bottom:1px solid var(--card-border,var(--border));transform:rotate(45deg);z-index:0;box-shadow:3px 3px 6px #1423410a}
 .viewer-card.bubble-below{transform-origin:var(--tail-x,50%) top}.viewer-card.bubble-below::after{top:-7px;bottom:auto;transform:rotate(225deg)}
 .viewer-sidebar.motion-in{animation:sidebar-in 260ms var(--motion-ease) both}
@@ -100,17 +100,17 @@ button.legend-filter[aria-pressed=true]{color:var(--ink)}
 @keyframes sidebar-out{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-8px)}}
 .viewer-card.motion-in{animation:station-bubble-in 290ms var(--motion-ease) both}
 .viewer-card.motion-out{pointer-events:none;animation:station-bubble-out 180ms var(--motion-exit) both}
-@keyframes station-bubble-in{from{opacity:0;transform:translateY(var(--bubble-shift,8px)) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes station-bubble-out{from{opacity:1;transform:translateY(0) scale(1)}to{opacity:0;transform:translateY(var(--bubble-end-shift,5px)) scale(.94)}}
+@keyframes station-bubble-in{from{opacity:0;transform:translateY(var(--bubble-shift,8px)) scale(var(--card-fit-start,.96))}to{opacity:1;transform:translateY(0) scale(var(--card-fit-scale,1))}}
+@keyframes station-bubble-out{from{opacity:1;transform:translateY(0) scale(var(--card-fit-scale,1))}to{opacity:0;transform:translateY(var(--bubble-end-shift,5px)) scale(var(--card-fit-start,.96))}}
  .viewer-card.bubble-below{--bubble-shift:-8px;--bubble-end-shift:-5px}
-.viewer-card-head{margin-bottom:10px}.viewer-card-head h3{font-size:20px}.viewer-photo{aspect-ratio:2.2;max-height:122px;margin-bottom:10px}.viewer-coords{margin-bottom:10px}.station-card-actions{display:flex;align-items:center;gap:6px;margin-top:8px}.station-card-actions .teleport-btn{height:36px;flex:1;min-width:0;font-size:13px;padding:0 9px;gap:7px;white-space:nowrap}.station-card-actions .teleport-btn i{width:16px;height:16px}.station-card-actions .coordinate-copy{width:36px;height:36px;flex-shrink:0;background:var(--surface2);color:var(--ink)}.station-card-actions .coordinate-copy i{width:16px;height:16px}.teleport-hint{font-size:11px;color:var(--muted);line-height:1.4;margin:7px 0 0}.teleport-manual{box-sizing:border-box;width:100%;padding:7px;margin-top:7px;border:1px solid var(--border);background:var(--surface2);border-radius:8px;color:var(--ink);font-size:12px}.coord-tile{padding:7px 4px 8px}.coord-tile strong{font-size:15px}.viewer-line-chip{font-size:11px}.viewer-card-body{min-width:0}
+.viewer-card-head{margin-bottom:10px}.viewer-card-head h3{font-size:20px}.viewer-photo{aspect-ratio:2.2;max-height:122px;margin-bottom:10px}.viewer-coords{margin-bottom:10px}.station-card-actions{display:flex;align-items:center;gap:6px;margin-top:8px}.station-card-actions .teleport-btn{height:36px;flex:1;min-width:0;font-size:13px;padding:0 9px;gap:7px;white-space:nowrap}.station-card-actions .teleport-btn i{width:16px;height:16px}.station-card-actions .photo-toggle{width:36px;height:36px;flex-shrink:0;background:var(--surface2);color:var(--ink);display:grid;place-items:center;padding:0;border:1px solid transparent}.station-card-actions .photo-toggle i{width:16px;height:16px}.teleport-hint{font-size:11px;color:var(--muted);line-height:1.4;margin:7px 0 0}.teleport-manual{box-sizing:border-box;width:100%;padding:7px;margin-top:7px;border:1px solid var(--border);background:var(--surface2);border-radius:8px;color:var(--ink);font-size:12px}.coord-tile{padding:7px 4px 8px}.coord-tile strong{font-size:15px}.viewer-line-chip{font-size:11px}.viewer-card-body{min-width:0}
 @media(max-width:720px){.viewer-card{left:0;right:auto;top:0;max-height:none;width:min(278px,calc(100% - 24px));padding:0}.viewer-card-inner{padding:11px}.viewer-card-head h3{font-size:18px}.viewer-photo{aspect-ratio:2.5;max-height:101px}.station-card-actions .teleport-btn{font-size:12px}.coord-tile strong{font-size:13px}}
 
-/* Station photo as a full-width cover. The photo dissolves into the actual card surface. */
+
 .viewer-card{width:min(320px,calc(100% - 24px));--card-surface:var(--card-bg,var(--panel))}
 .viewer-card-inner{padding:0;background:var(--card-surface);border-radius:14px}
 .viewer-card-head{position:relative;display:flex;align-items:flex-start;margin:0;padding:15px 15px 8px;min-height:60px;overflow:hidden;border-radius:14px 14px 0 0}
-.viewer-card-title{position:relative;z-index:2;min-width:0;flex:1;padding-right:34px}
+.viewer-card-title{position:relative;z-index:2;min-width:0;flex:1;padding-right:0}
 .viewer-card-head h3{font-size:22px;line-height:1.15;letter-spacing:-.6px;margin:0 0 5px;font-weight:800;overflow-wrap:anywhere;color:var(--ink)}
 .viewer-card-head .icon-btn{position:absolute;top:9px;right:9px;z-index:3;width:34px;height:34px;border-radius:10px}
 .viewer-card-title .viewer-station-status{line-height:1.35}
@@ -130,7 +130,7 @@ button.legend-filter[aria-pressed=true]{color:var(--ink)}
 .viewer-card-content .coord-tile{padding:9px 4px}
 .viewer-card-content .coord-tile strong{font-size:15px}
 .viewer-card-content .station-card-actions{margin-top:8px}
-.viewer-card-content .station-card-actions .teleport-btn,.viewer-card-content .coordinate-copy{height:38px}
+.viewer-card-content .station-card-actions .teleport-btn,.viewer-card-content .photo-toggle{height:38px}
 @media(max-width:720px){
  .viewer-card{width:min(294px,calc(100% - 24px))}
  .viewer-card-head{padding:13px 13px 6px}
@@ -144,15 +144,81 @@ button.legend-filter[aria-pressed=true]{color:var(--ink)}
  .viewer-card.has-photo .viewer-card-head{min-height:154px;padding-top:76px}
 }
 
+.viewer-nav-toggle{display:grid;place-items:center;align-self:center;flex-shrink:0;padding:0}
+.viewer-nav-toggle i{width:19px;height:19px;display:grid;place-items:center;margin:0}
+.viewer-card{width:var(--card-width,min(352px,calc(100% - 24px)));max-height:none;overflow:visible;transform:scale(var(--card-fit-scale,1))}
+.viewer-card.card-scaled,.viewer-card.card-scaled.bubble-below{transform-origin:top left}
+.viewer-card .viewer-card-inner{max-height:none;overflow:visible;padding:0;scrollbar-width:none}
+.viewer-card-head{min-height:64px;padding:14px 15px 8px}
+.viewer-card-title{padding-right:0}
+.viewer-card.has-photo .viewer-card-head{min-height:var(--hero-height,205px);padding:var(--hero-top,117px) 15px 8px}
+.viewer-card.has-photo .viewer-card-title{padding-right:0}
+.photo-level-label{position:absolute;top:10px;left:12px;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:3;padding:5px 9px;border-radius:20px;font-size:10px;font-weight:650;color:#fff;background:#101726a6;border:1px solid #ffffff40;backdrop-filter:blur(8px)}
+.viewer-card.has-photo .viewer-photo img.photo-layer{position:absolute;inset:0;opacity:0;transform:translateY(var(--slide-offset,10px)) scale(1.015);transition:opacity 240ms var(--motion-ease),transform 300ms var(--motion-ease)}
+.viewer-card.has-photo .viewer-photo .surface-layer{--slide-offset:-10px}
+.viewer-card.has-photo .viewer-photo .photo-layer.is-active.is-loaded{opacity:1;transform:translateY(0) scale(1)}
+.viewer-card .viewer-card-content{padding:5px 14px 13px}
+.viewer-card-content .viewer-coords{margin-bottom:10px}
+.viewer-card-content .coord-grid{width:100%;border:0;padding:0;background:transparent;cursor:pointer;text-align:center;color:var(--ink);font:inherit;border-radius:9px}
+.viewer-card-content .coord-grid .coord-tile{display:block;padding:7px 4px 8px;transition:background-color 160ms ease,color 160ms ease,box-shadow 160ms ease,transform 160ms var(--motion-ease)}
+.viewer-card-content .coord-grid:hover .coord-tile,.viewer-card-content .coord-grid:focus-visible .coord-tile{background:var(--primary-soft);color:var(--primary)}
+.viewer-card-content .coord-grid:active .coord-tile{transform:scale(.97)}
+.viewer-card-content .coord-grid.is-copied .coord-tile{background:var(--primary-soft);color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary)}
+.viewer-card-content .coord-grid:focus-visible,.station-card-actions .photo-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.station-card-actions .photo-toggle:hover,.station-card-actions .photo-toggle[aria-pressed=true]{background:var(--primary-soft);color:var(--primary);border-color:var(--primary-soft)}
+.station-card-actions .photo-toggle[hidden],.viewer-card .photo-level-label[hidden],.viewer-card .card-photo-error[hidden]{display:none!important}
+.viewer-card-content .coord-tile span{margin-bottom:2px}
+.viewer-card-content .station-card-actions{margin-top:6px}
+.viewer-card-content .station-card-actions .teleport-btn,.viewer-card-content .photo-toggle{height:35px;margin-top:0}
+.card-section-head{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:5px;min-height:16px}
+.card-section-head .card-section-title{margin:0;line-height:1.2}
+.card-section-pager{display:flex;align-items:center;gap:3px;color:var(--muted);font-size:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.card-section-pager .card-page-btn{display:grid;place-items:center;width:21px;height:21px;border-radius:6px;background:var(--surface2);padding:0;color:var(--ink)}
+.card-page-btn i{width:13px;height:13px}.card-page-btn:disabled{opacity:.35}
+.viewer-line-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.viewer-line-chip:only-child{grid-column:1/-1}
+.viewer-line-chip{padding:4px 6px;gap:5px;min-width:0}
+.viewer-line-chip .chip-dot{width:18px;height:18px}
+.viewer-transfer-section{margin-top:9px}
+.viewer-transfer-section .transfer-list{margin:0;gap:5px}
+.viewer-transfer-section .viewer-transfer-link{padding:7px 8px;gap:7px}
+.viewer-transfer-link .transfer-row-info{gap:3px}
+.viewer-transfer-link .transfer-row-lines{gap:4px}
+.viewer-transfer-link .transfer-line-number{min-width:16px;height:16px}
+.viewer-card.card-compact .viewer-card-head{min-height:55px;padding:10px 12px 5px}
+.viewer-card.card-compact.has-photo .viewer-card-head{min-height:var(--hero-height,130px);padding:var(--hero-top,60px) 12px 5px}
+.viewer-card.card-compact .viewer-card-head h3{font-size:18px;margin-bottom:3px;line-height:1.1}
+.viewer-card.card-compact .viewer-station-status{font-size:10px;line-height:1.2}
+.viewer-card.card-compact .viewer-card-content{padding:4px 11px 9px}
+.viewer-card.card-compact .photo-level-label{top:8px;left:9px;max-width:calc(100% - 18px);padding:4px 7px}
+.viewer-card.card-compact .coord-grid .coord-tile{padding:5px 4px}
+.viewer-card.card-compact .coord-tile span{font-size:10px;margin:0}
+.viewer-card.card-compact .coord-tile strong{font-size:13px}
+.viewer-card.card-compact .viewer-coords{margin-bottom:7px}
+.viewer-card.card-compact .station-card-actions{margin-top:5px}
+.viewer-card.card-compact .station-card-actions .teleport-btn,.viewer-card.card-compact .station-card-actions .photo-toggle{height:31px}
+.viewer-card.card-compact .viewer-line-chip{padding:3px 5px;font-size:10px}
+.viewer-card.card-compact .viewer-transfer-section{margin-top:6px}
+.viewer-card.card-compact .viewer-transfer-link{padding:5px 6px;gap:5px}
+.viewer-card.card-compact .viewer-transfer-link .transfer-row-info{flex-direction:row;align-items:center;gap:5px}
+.viewer-card.card-compact .viewer-transfer-link .transfer-row-info strong{font-size:12px;flex:1}
+.viewer-card.card-compact .viewer-transfer-link .transfer-row-lines{flex:0 1 auto;min-width:0;gap:3px}
+.viewer-card.card-compact .viewer-transfer-link .transfer-row-icon i{width:16px;height:16px}
+.viewer-card.card-compact .card-section-head{margin-bottom:3px;min-height:14px}
+.viewer-card.card-compact .card-section-title{font-size:11px}
+.viewer-card.card-compact .viewer-transfer-section .transfer-list{gap:4px}
+.viewer-card.card-compact .teleport-hint{font-size:10px;margin:4px 0 0}
+.viewer-card.card-compact .teleport-manual{padding:4px;margin-top:4px;font-size:11px}
+@media(max-width:720px){.viewer-card{width:var(--card-width,min(344px,calc(100% - 24px)))}.viewer-card-head h3{font-size:20px}}
 </style></head><body><header class="topbar"><div class="brand-icon" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M7 26V10l11 10 11-10v16" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="26" r="2.7" fill="currentColor"/><circle cx="29" cy="26" r="2.7" fill="currentColor"/></svg></div><div class="viewer-brand-title"><strong id="view-title"></strong></div><div class="top-actions"><button class="icon-btn viewer-nav-toggle" id="viewer-nav-toggle" aria-label="Показать или скрыть список станций" title="Список станций" aria-expanded="true"><i data-icon="layers"></i></button><button class="icon-btn" id="theme-toggle" aria-label="Переключить тему"></button><button class="btn primary viewer-export-btn" id="viewer-export"><i data-icon="download"></i><span>PNG</span></button></div></header>
  <div class="workspace viewer-workspace" id="viewer-workspace"><aside class="sidebar viewer-sidebar"><div class="side-intro"><h1>Метрополитен</h1><p>Выберите линию или станцию</p></div><section class="lines-section"><div class="section-heading"><h2>Линии <span class="count" id="viewer-line-count"></span></h2></div><div class="line-list" id="view-lines"></div></section><section class="stations-section"><div class="section-heading"><h2>Станции <span class="count" id="viewer-station-count"></span></h2></div><div class="search-wrap"><i data-icon="search"></i><input id="viewer-search" placeholder="Найти станцию…" aria-label="Поиск станции"></div><div class="station-list" id="view-stations"></div></section></aside>
  <main class="main viewer-main"><div class="map-top"><div><h2 id="view-map-heading">Карта метро</h2></div><div class="map-actions"><div class="segmented" role="group" aria-label="Вид карты"><button data-mode="schematic" class="active"><i data-icon="route"></i> Схема</button><button data-mode="geographic"><i data-icon="globe"></i> География</button></div><button id="grid-toggle" class="icon-btn" title="Показать сетку" aria-label="Показать сетку"><i data-icon="grid"></i></button></div></div>
  <div class="map-surface" id="map-surface"><div class="map-inset"><div class="map-chip"><i data-icon="map-pin"></i><span id="map-stats"></span></div></div><div class="map-holder" id="map-holder"><svg id="metro-map" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Карта сети метро"></svg></div><div class="map-legend" id="map-legend"></div><div class="zoom-tools"><button id="zoom-in" title="Приблизить" aria-label="Приблизить"><i data-icon="plus"></i></button><div id="zoom-percent">100%</div><button id="zoom-out" title="Отдалить" aria-label="Отдалить"><i data-icon="minus"></i></button><span></span><button id="fit-map" title="Показать всю сеть" aria-label="Показать всю сеть"><i data-icon="maximize"></i></button></div><div class="compass" aria-label="Север, отрицательное Z"><svg viewBox="0 0 42 59" fill="none"><text x="21" y="11" text-anchor="middle" fill="currentColor" font-family="system-ui" font-size="11" font-weight="700">N</text><path d="M21 17L31 45L21 39L11 45Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M21 17V39L11 45Z" fill="currentColor"/><text x="21" y="57" text-anchor="middle" fill="currentColor" font-family="system-ui" font-size="9">−Z</text></svg></div>
- <section class="viewer-card" id="station-card" aria-label="Информация о станции" hidden><div class="viewer-card-inner"><div class="viewer-card-head" id="card-header"><div class="viewer-photo" id="card-photo" hidden></div><div class="viewer-card-title"><h3 id="card-name"></h3><div id="card-status"></div><span class="card-photo-error" id="card-photo-error" hidden>Фото недоступно</span></div><button id="card-close" class="icon-btn" aria-label="Закрыть карточку"><i data-icon="x"></i></button></div><div class="viewer-card-content" id="station-card-body"></div></div></section></div><footer class="map-footer"><span><i data-icon="mouse"></i> Нажмите на станцию или линию · Пустая область — сброс</span><span id="map-scale"></span><span class="footer-right">X → восток · Z → юг</span></footer></main></div>
+ <section class="viewer-card" id="station-card" aria-label="Информация о станции" hidden><div class="viewer-card-inner"><div class="viewer-card-head" id="card-header"><div class="viewer-photo" id="card-photo" hidden></div><span id="card-photo-label" class="photo-level-label" hidden></span><div class="viewer-card-title"><h3 id="card-name"></h3><div id="card-status"></div><span class="card-photo-error" id="card-photo-error" hidden>Фото недоступно</span></div></div><div class="viewer-card-content" id="station-card-body"></div></div></section></div><footer class="map-footer"><span><i data-icon="mouse"></i> Нажмите на станцию или линию · Пустая область — сброс</span><span id="map-scale"></span><span class="footer-right">X → восток · Z → юг</span></footer></main></div>
  <div id="viewer-export-dialog" class="backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-label="Экспорт PNG"><div class="modal-head"><div><h2>Экспорт карты</h2><p>Вся сеть с координатами в высоком разрешении.</p></div><button id="viewer-export-close" class="icon-btn" aria-label="Закрыть"><i data-icon="x"></i></button></div><div class="modal-body"><div id="viewer-export-preview" class="export-preview viewer-export-preview"></div><div class="fields-row"><div class="field"><label for="viewer-export-size">Разрешение</label><select id="viewer-export-size"><option value="1920">1920 × 1080</option><option value="2560">2560 × 1440</option><option value="3840">3840 × 2160</option></select></div><div class="field"><label for="viewer-export-theme">Тема</label><select id="viewer-export-theme"><option value="light">Светлая</option><option value="dark">Тёмная</option></select></div></div><label class="checkbox-row"><input id="viewer-export-grid" type="checkbox" checked> Сетка карты</label><label class="checkbox-row"><input id="viewer-export-coords" type="checkbox" checked> Координаты станций</label><label class="checkbox-row"><input id="viewer-export-legend" type="checkbox" checked> Легенда линий</label></div><div class="modal-footer"><button id="viewer-export-cancel" class="btn secondary">Отмена</button><button id="viewer-export-save" class="btn primary">Скачать PNG</button></div></section></div><div id="view-toast" class="toast" role="status" hidden></div><script>const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const paths={"transfer":"\u003cpath d=\"M4 8h16m-4-4 4 4-4 4M20 16H4m4-4-4 4 4 4\"/\u003e","chevron-right":"\u003cpath d=\"m9 6 6 6-6 6\"/\u003e","plus":"\u003cpath d=\"M12 5v14M5 12h14\"/\u003e","minus":"\u003cpath d=\"M5 12h14\"/\u003e","more":"\u003ccircle cx=\"5\" cy=\"12\" r=\"1\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"1\"/\u003e\u003ccircle cx=\"19\" cy=\"12\" r=\"1\"/\u003e","edit":"\u003cpath d=\"m16 3 5 5-12 12-6 1 1-6L16 3ZM13 6l5 5\"/\u003e","check-circle":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"m8 12 3 3 5-6\"/\u003e","check":"\u003cpath d=\"m5 12 4 4L19 6\"/\u003e","sun":"\u003ccircle cx=\"12\" cy=\"12\" r=\"4\"/\u003e\u003cpath d=\"M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1\"/\u003e","moon":"\u003cpath d=\"M20.9 13.3A9 9 0 1 1 10.7 3.1a7 7 0 0 0 10.2 10.2Z\"/\u003e","download":"\u003cpath d=\"M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3\"/\u003e","upload":"\u003cpath d=\"M12 16V4m-5 5 5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3\"/\u003e","trash":"\u003cpath d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5\"/\u003e","map":"\u003cpath d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6ZM9 3v15m6-12v15\"/\u003e","route":"\u003ccircle cx=\"6\" cy=\"18\" r=\"2.5\"/\u003e\u003ccircle cx=\"18\" cy=\"6\" r=\"2.5\"/\u003e\u003cpath d=\"M6 15.5v-4a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2\"/\u003e","globe":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/\u003e\u003cpath d=\"M3 12h18\"/\u003e","grid":"\u003crect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/\u003e\u003cpath d=\"M3 9h18M3 15h18M9 3v18M15 3v18\"/\u003e","search":"\u003ccircle cx=\"10.8\" cy=\"10.8\" r=\"6.7\"/\u003e\u003cpath d=\"m16 16 4 4\"/\u003e","info":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"M12 11v5m0-8h.01\"/\u003e","map-pin":"\u003cpath d=\"M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z\"/\u003e\u003ccircle cx=\"12\" cy=\"10\" r=\"2.5\"/\u003e","maximize":"\u003cpath d=\"M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3\"/\u003e","mouse":"\u003crect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"5\"/\u003e\u003cpath d=\"M12 6v4\"/\u003e","x":"\u003cpath d=\"m6 6 12 12M18 6 6 18\"/\u003e","chevron-up":"\u003cpath d=\"m6 15 6-6 6 6\"/\u003e","chevron-down":"\u003cpath d=\"m6 9 6 6 6-6\"/\u003e","layers":"\u003cpath d=\"m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5\"/\u003e","image":"\u003crect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/\u003e\u003ccircle cx=\"8\" cy=\"8\" r=\"1.5\"/\u003e\u003cpath d=\"m3 17 5-5 4 4 3-3 6 6\"/\u003e","teleport":"\u003cpath d=\"M3 12h14M12 7l5 5-5 5M20 4v16\"/\u003e","copy":"\u003crect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/\u003e\u003cpath d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/\u003e"};
-let state={"name":"By Nykolskiy","demo":false,"stations":[{"id":"aeb96c5c-3f7a-4068-8b42-314d0a4a9885","name":"ДВОРЦОВАЯ","x":-1,"z":735,"y":36,"status":"active","photo":"https://i.imgur.com/5yZgWuU.png"},{"id":"feb99cc4-a26a-4bf8-9c9b-05083b3c473a","name":"ТЕАТР ИСКУСТВ","x":-1,"z":391,"y":36,"status":"active","photo":"https://i.imgur.com/lxx6aei.png"},{"id":"2cc8b034-1293-422c-949f-64771541ff08","name":"СПАВН","x":4,"z":0,"y":36,"status":"active","photo":"https://i.imgur.com/Xadlqbm.png"},{"id":"5f1685a1-93cd-4dda-a244-81c7237f7d04","name":"ОБЩЕЖИТИЕ (Дом Дона)","x":4,"z":-545,"y":37,"status":"active","photo":"https://i.imgur.com/c69G8sz.png"},{"id":"1f9aa37b-9808-45c7-b117-c458f86d35b9","name":"АМЕТИСТОВАЯ","x":3,"z":-1382,"y":36,"status":"active","photo":"https://i.imgur.com/5YGRpJa.png"},{"id":"f8f15490-ec56-4d8b-b82e-46aecd7b93b4","name":"КАРАМЕЛЬНАЯ","x":3,"z":-2500,"y":36,"status":"active","photo":"https://i.imgur.com/J1R3Isc.png"},{"id":"c8d7060f-b835-418a-9339-b2eb7186cf8f","name":"3 БИОМА","x":3,"z":-3630,"y":36,"status":"active","photo":"https://i.imgur.com/OP6HTiJ.png"},{"id":"8c1e5ce3-4568-4c74-8ad3-017fa7b6b060","name":"ПАРК ОТДЫХА","x":4,"z":-4756,"y":36,"status":"active","photo":"https://i.imgur.com/AVbgsAb.png"},{"id":"0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab","name":"ПЫШНАЯ","x":3,"z":-5874,"y":36,"status":"active","photo":"https://i.imgur.com/oPQOqno.png"},{"id":"959f43c6-70a6-42e1-99a5-d1904160b6ee","name":"ВОДНАЯ ГЛАДЬ","x":-3068,"z":-1420,"y":23,"status":"active","photo":""},{"id":"30504f62-d912-4139-81b6-5b05fcc8b467","name":"АТЛАНТИДА","x":-2373,"z":-1422,"y":23,"status":"active","photo":""},{"id":"9b82ffa6-1be6-4447-9405-c218012f5bbd","name":"ПОРТОВАЯ","x":-1700,"z":-1422,"y":23,"status":"active","photo":""},{"id":"49da2206-f371-435a-a7ec-169dfb7292d4","name":"ИСПЫТАТЕЛЬНАЯ","x":-1000,"z":-1422,"y":23,"status":"active","photo":""},{"id":"259a2602-5f0b-48af-ba26-079d527a5639","name":"ДРЕВНИЙ ГОРОД","x":-282,"z":-1422,"y":23,"status":"active","photo":""},{"id":"de43b2c3-cd92-476e-a731-9e93836cc41c","name":"АМЕТИСТОВАЯ","x":41,"z":-1422,"y":23,"status":"active","photo":""},{"id":"be8dc49c-209c-4063-8b61-3e1ce1c0ff11","name":"ПРИЗМАРИНОВЫЙ ДВОРЕЦ","x":720,"z":-1422,"y":23,"status":"active","photo":""},{"id":"d16d5aaa-aee7-4552-ad9d-4a7c32e6e99c","name":"МАЯК","x":1091,"z":-1422,"y":29,"status":"active","photo":""},{"id":"6762c48c-70f6-41e2-be07-fe792a60a747","name":"КОРАБЛЕ-СТРОИТЕЛЬНАЯ","x":1293,"z":-1422,"y":23,"status":"active","photo":""},{"id":"cdd42b1a-d5a1-4e2a-a39b-bdb2cc7e056a","name":"АШЕРОНСКАЯ","x":-6132,"z":-5912,"y":26,"status":"active","photo":""},{"id":"7ba9d717-c900-4ee3-83d6-8c1bbb1baeec","name":"БЕРЁЗОВАЯ РОЩА","x":-5526,"z":-5912,"y":26,"status":"active","photo":""},{"id":"61e934d9-f1e4-4306-a6c4-8a00c849c774","name":"САВАННАЯ ДЕРЕВНЯ","x":-5127,"z":-5912,"y":26,"status":"active","photo":""},{"id":"c52adbe7-eb88-4c05-87ba-10786087685c","name":"ДЖУНГЛИ","x":-4527,"z":-5912,"y":26,"status":"active","photo":""},{"id":"54f2bf15-4455-4976-ac7d-be48b9457b23","name":"ПУСТЫННЫЙ ОСТРОВ","x":-3626,"z":-5912,"y":26,"status":"active","photo":""},{"id":"ad587961-c372-4c0a-8f2d-3f8f185d7c38","name":"ГАЛЕРЕЯ","x":-3017,"z":-5912,"y":26,"status":"active","photo":""},{"id":"5add5d50-f58c-44b8-97ba-c036f2c0b353","name":"МИЦЕЛИВАЯ","x":-2658,"z":-5914,"y":26,"status":"active","photo":""},{"id":"0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","name":"РАДУЖНАЯ","x":-1330,"z":-5912,"y":26,"status":"active","photo":""},{"id":"3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8","name":"ПЫШНАЯ","x":3,"z":-5912,"y":26,"status":"active","photo":""},{"id":"488171dd-aba7-486b-9833-661926284bf2","name":"САКУРА","x":718,"z":-5912,"y":26,"status":"active","photo":""},{"id":"4573606d-11a1-4c1a-a391-8c5b64d63eaf","name":"ПРИБРЕЖНАЯ","x":1327,"z":-5912,"y":26,"status":"active","photo":""},{"id":"d2a287dc-574f-4e4c-a592-8fb86e9ca37a","name":"СПОРТИВНАЯ","x":88,"z":811,"y":-34,"status":"active","photo":""},{"id":"ec26b2b3-c17b-4a2b-8cf4-af6372c158b1","name":"ВОДНИКИ","x":425,"z":811,"y":-34,"status":"active","photo":""},{"id":"408fcd7d-4334-4985-bb94-0f7f7de781a9","name":"ПРИБРЕЖНАЯ","x":1321,"z":-5912,"y":33,"status":"active","photo":""},{"id":"ce8b27db-1106-49af-be3f-c27314651ebc","name":"ОКЕАН","x":1321,"z":-5113,"y":33,"status":"active","photo":""},{"id":"87a05a59-e0f7-4dc0-a48c-d79b15aeaa56","name":"БЕРЁЗОВАЯ РОЩА","x":1323,"z":-4252,"y":33,"status":"active","photo":""},{"id":"bef1f694-66b9-4b24-ad9e-31fddeab6880","name":"ЕЛОВАЯ РОЩА","x":1322,"z":-3279,"y":33,"status":"active","photo":""},{"id":"b1a44d19-58ca-4740-939c-2ecc4d5e657a","name":"СКАЛИСТАЯ","x":1321,"z":-2806,"y":81,"status":"active","photo":""},{"id":"e5182945-00de-4870-ada9-032b0b0f6e69","name":"ПРИБРЕЖНАЯ","x":1321,"z":-1422,"y":81,"status":"active","photo":""},{"id":"68c884fb-af77-44d2-a5e7-a47086239988","name":"ЕЛИСЕЕВСКАЯ","x":-1396,"z":-5839,"y":-26,"status":"active","photo":""},{"id":"6bbd8759-7f2e-41d3-9a23-d8744f11f124","name":"ШУМКИНСКАЯ","x":-1396,"z":-4593,"y":-26,"status":"active","photo":""},{"id":"adc48e0b-6fe6-4bd1-bb57-9adef9061d57","name":"ГРИБНАЯ","x":-1396,"z":-3614,"y":-26,"status":"active","photo":""},{"id":"011f61d2-41fd-4325-a5ce-9f659afa63db","name":"ПЕРЛАМУТРОВАЯ (ЛЮМЬЕРА)","x":-1395,"z":-3107,"y":-25,"status":"construction","photo":""},{"id":"f9bb7a27-3507-4b49-8515-b7d49be105c0","name":"ДРЕВНЯЯ АРКА","x":-1395,"z":-1459,"y":-26,"status":"construction","photo":""},{"id":"d0e49d35-07da-4d02-9de4-75fc087c7186","name":"КОРАЛЛОВАЯ","x":-3070,"z":-5840,"y":0,"status":"active","photo":""},{"id":"0d7fe8ee-a062-48c7-bc95-4e8a24577125","name":"ДВОРЕЦ СТРАЖЕЙ","x":-3070,"z":-4840,"y":0,"status":"active","photo":""},{"id":"078ecbdb-ee9f-4e2e-90b4-3781aff63085","name":"ДВОРЕЦ","x":-3067,"z":-4018,"y":0,"status":"active","photo":""},{"id":"b6c71a50-6f72-4f10-b420-5738208ae8e9","name":"ПЕЩЕРНАЯ ДЕРЕВНЯ","x":-3068,"z":-2440,"y":0,"status":"active","photo":""},{"id":"ac7803a4-1649-4f0f-ae7d-b8a7766949e6","name":"ВОДНАЯ ГЛАДЬ","x":-3068,"z":-1420,"y":0,"status":"active","photo":""},{"id":"7b576168-c964-41c9-a5bc-5d00937477e1","name":"ПЕСЧАНАЯ ДЕРЕВНЯ","x":-3066,"z":-860,"y":0,"status":"active","photo":""},{"id":"52c7da04-a7ff-47e4-b243-10679404a708","name":"АКАЦИЕВАЯ ДЕРЕВНЯ","x":-3068,"z":-440,"y":0,"status":"active","photo":""},{"id":"1c0539ee-c5a6-40e1-8221-843638f35e96","name":"ДУБОВАЯ ДЕРЕВНЯ","x":-3068,"z":650,"y":0,"status":"active","photo":""}],"lines":[{"id":"3eff3637-595a-4e56-bc6f-427ced25930f","name":"Первая","number":"1","color":"#eb5c68","stations":["aeb96c5c-3f7a-4068-8b42-314d0a4a9885","feb99cc4-a26a-4bf8-9c9b-05083b3c473a","2cc8b034-1293-422c-949f-64771541ff08","5f1685a1-93cd-4dda-a244-81c7237f7d04","1f9aa37b-9808-45c7-b117-c458f86d35b9","f8f15490-ec56-4d8b-b82e-46aecd7b93b4","c8d7060f-b835-418a-9339-b2eb7186cf8f","8c1e5ce3-4568-4c74-8ad3-017fa7b6b060","0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab"]},{"id":"51dcf5d9-6746-472a-96c3-d81751cda386","name":"Вторая","number":"2","color":"#21b58a","stations":["959f43c6-70a6-42e1-99a5-d1904160b6ee","30504f62-d912-4139-81b6-5b05fcc8b467","9b82ffa6-1be6-4447-9405-c218012f5bbd","49da2206-f371-435a-a7ec-169dfb7292d4","259a2602-5f0b-48af-ba26-079d527a5639","de43b2c3-cd92-476e-a731-9e93836cc41c","be8dc49c-209c-4063-8b61-3e1ce1c0ff11","d16d5aaa-aee7-4552-ad9d-4a7c32e6e99c","6762c48c-70f6-41e2-be07-fe792a60a747"]},{"id":"3d63a035-6b5f-4712-8cfb-f5484813ec56","name":"Третья","number":"3","color":"#3478eb","stations":["cdd42b1a-d5a1-4e2a-a39b-bdb2cc7e056a","7ba9d717-c900-4ee3-83d6-8c1bbb1baeec","61e934d9-f1e4-4306-a6c4-8a00c849c774","c52adbe7-eb88-4c05-87ba-10786087685c","54f2bf15-4455-4976-ac7d-be48b9457b23","ad587961-c372-4c0a-8f2d-3f8f185d7c38","5add5d50-f58c-44b8-97ba-c036f2c0b353","0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8","488171dd-aba7-486b-9833-661926284bf2","4573606d-11a1-4c1a-a391-8c5b64d63eaf"]},{"id":"b7f93880-50f2-49c5-af95-d085efe047f7","name":"Четвертая","number":"4","color":"#13a9bc","stations":["d2a287dc-574f-4e4c-a592-8fb86e9ca37a","ec26b2b3-c17b-4a2b-8cf4-af6372c158b1"]},{"id":"107d9b1d-2657-4b6c-b98b-1b3bb884f4f4","name":"Пятая","number":"5","color":"#a17b55","stations":["408fcd7d-4334-4985-bb94-0f7f7de781a9","ce8b27db-1106-49af-be3f-c27314651ebc","87a05a59-e0f7-4dc0-a48c-d79b15aeaa56","bef1f694-66b9-4b24-ad9e-31fddeab6880","b1a44d19-58ca-4740-939c-2ecc4d5e657a","e5182945-00de-4870-ada9-032b0b0f6e69"]},{"id":"bcdc3d73-cd55-4958-ab8c-01c176a7551a","name":"Шестая","number":"6","color":"#f0a13a","stations":["68c884fb-af77-44d2-a5e7-a47086239988","6bbd8759-7f2e-41d3-9a23-d8744f11f124","adc48e0b-6fe6-4bd1-bb57-9adef9061d57","011f61d2-41fd-4325-a5ce-9f659afa63db","f9bb7a27-3507-4b49-8515-b7d49be105c0"]},{"id":"b49f447b-5eb3-4ed7-a17b-9b03a30f1480","name":"Седьмая","number":"7","color":"#8e67e9","stations":["d0e49d35-07da-4d02-9de4-75fc087c7186","0d7fe8ee-a062-48c7-bc95-4e8a24577125","078ecbdb-ee9f-4e2e-90b4-3781aff63085","b6c71a50-6f72-4f10-b420-5738208ae8e9","ac7803a4-1649-4f0f-ae7d-b8a7766949e6","7b576168-c964-41c9-a5bc-5d00937477e1","52c7da04-a7ff-47e4-b243-10679404a708","1c0539ee-c5a6-40e1-8221-843638f35e96"]}],"transfers":[{"a":"959f43c6-70a6-42e1-99a5-d1904160b6ee","b":"ac7803a4-1649-4f0f-ae7d-b8a7766949e6"},{"a":"408fcd7d-4334-4985-bb94-0f7f7de781a9","b":"4573606d-11a1-4c1a-a391-8c5b64d63eaf"},{"a":"ad587961-c372-4c0a-8f2d-3f8f185d7c38","b":"d0e49d35-07da-4d02-9de4-75fc087c7186"},{"a":"0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","b":"68c884fb-af77-44d2-a5e7-a47086239988"},{"a":"6762c48c-70f6-41e2-be07-fe792a60a747","b":"e5182945-00de-4870-ada9-032b0b0f6e69"},{"a":"aeb96c5c-3f7a-4068-8b42-314d0a4a9885","b":"d2a287dc-574f-4e4c-a592-8fb86e9ca37a"},{"a":"1f9aa37b-9808-45c7-b117-c458f86d35b9","b":"de43b2c3-cd92-476e-a731-9e93836cc41c"},{"a":"0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab","b":"3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8"}]},theme=browserTheme(),themeManual=false,mode="schematic",grid=false,selectedLine="all",selectedStation=null;
+const paths={"transfer":"\u003cpath d=\"M4 8h16m-4-4 4 4-4 4M20 16H4m4-4-4 4 4 4\"/\u003e","chevron-right":"\u003cpath d=\"m9 6 6 6-6 6\"/\u003e","chevron-left":"\u003cpath d=\"m15 6-6 6 6 6\"/\u003e","plus":"\u003cpath d=\"M12 5v14M5 12h14\"/\u003e","minus":"\u003cpath d=\"M5 12h14\"/\u003e","more":"\u003ccircle cx=\"5\" cy=\"12\" r=\"1\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"1\"/\u003e\u003ccircle cx=\"19\" cy=\"12\" r=\"1\"/\u003e","edit":"\u003cpath d=\"m16 3 5 5-12 12-6 1 1-6L16 3ZM13 6l5 5\"/\u003e","check-circle":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"m8 12 3 3 5-6\"/\u003e","check":"\u003cpath d=\"m5 12 4 4L19 6\"/\u003e","sun":"\u003ccircle cx=\"12\" cy=\"12\" r=\"4\"/\u003e\u003cpath d=\"M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1\"/\u003e","moon":"\u003cpath d=\"M20.9 13.3A9 9 0 1 1 10.7 3.1a7 7 0 0 0 10.2 10.2Z\"/\u003e","download":"\u003cpath d=\"M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3\"/\u003e","upload":"\u003cpath d=\"M12 16V4m-5 5 5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3\"/\u003e","trash":"\u003cpath d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5\"/\u003e","map":"\u003cpath d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6ZM9 3v15m6-12v15\"/\u003e","route":"\u003ccircle cx=\"6\" cy=\"18\" r=\"2.5\"/\u003e\u003ccircle cx=\"18\" cy=\"6\" r=\"2.5\"/\u003e\u003cpath d=\"M6 15.5v-4a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2\"/\u003e","globe":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/\u003e\u003cpath d=\"M3 12h18\"/\u003e","grid":"\u003crect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/\u003e\u003cpath d=\"M3 9h18M3 15h18M9 3v18M15 3v18\"/\u003e","search":"\u003ccircle cx=\"10.8\" cy=\"10.8\" r=\"6.7\"/\u003e\u003cpath d=\"m16 16 4 4\"/\u003e","info":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/\u003e\u003cpath d=\"M12 11v5m0-8h.01\"/\u003e","map-pin":"\u003cpath d=\"M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z\"/\u003e\u003ccircle cx=\"12\" cy=\"10\" r=\"2.5\"/\u003e","maximize":"\u003cpath d=\"M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3\"/\u003e","mouse":"\u003crect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"5\"/\u003e\u003cpath d=\"M12 6v4\"/\u003e","x":"\u003cpath d=\"m6 6 12 12M18 6 6 18\"/\u003e","chevron-up":"\u003cpath d=\"m6 15 6-6 6 6\"/\u003e","chevron-down":"\u003cpath d=\"m6 9 6 6 6-6\"/\u003e","layers":"\u003cpath d=\"m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5\"/\u003e","image":"\u003crect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/\u003e\u003ccircle cx=\"8\" cy=\"8\" r=\"1.5\"/\u003e\u003cpath d=\"m3 17 5-5 4 4 3-3 6 6\"/\u003e","teleport":"\u003cpath d=\"M3 12h14M12 7l5 5-5 5M20 4v16\"/\u003e","copy":"\u003crect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/\u003e\u003cpath d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/\u003e"};
+let state={"name":"By Nykolskiy","demo":false,"stations":[{"id":"aeb96c5c-3f7a-4068-8b42-314d0a4a9885","name":"ДВОРЦОВАЯ","x":-1,"z":735,"y":36,"status":"active","photo":"https://i.imgur.com/5yZgWuU.png","surfacePhoto":""},{"id":"feb99cc4-a26a-4bf8-9c9b-05083b3c473a","name":"ТЕАТР ИСКУСТВ","x":-1,"z":391,"y":36,"status":"active","photo":"https://i.imgur.com/lxx6aei.png","surfacePhoto":""},{"id":"2cc8b034-1293-422c-949f-64771541ff08","name":"СПАВН","x":4,"z":0,"y":36,"status":"active","photo":"https://i.imgur.com/Xadlqbm.png","surfacePhoto":""},{"id":"5f1685a1-93cd-4dda-a244-81c7237f7d04","name":"ОБЩЕЖИТИЕ (Дом Дона)","x":4,"z":-545,"y":37,"status":"active","photo":"https://i.imgur.com/c69G8sz.png","surfacePhoto":""},{"id":"1f9aa37b-9808-45c7-b117-c458f86d35b9","name":"АМЕТИСТОВАЯ","x":3,"z":-1382,"y":36,"status":"active","photo":"https://i.imgur.com/5YGRpJa.png","surfacePhoto":""},{"id":"f8f15490-ec56-4d8b-b82e-46aecd7b93b4","name":"КАРАМЕЛЬНАЯ","x":3,"z":-2500,"y":36,"status":"active","photo":"https://i.imgur.com/J1R3Isc.png","surfacePhoto":""},{"id":"c8d7060f-b835-418a-9339-b2eb7186cf8f","name":"3 БИОМА","x":3,"z":-3630,"y":36,"status":"active","photo":"https://i.imgur.com/OP6HTiJ.png","surfacePhoto":""},{"id":"8c1e5ce3-4568-4c74-8ad3-017fa7b6b060","name":"ПАРК ОТДЫХА","x":4,"z":-4756,"y":36,"status":"active","photo":"https://i.imgur.com/AVbgsAb.png","surfacePhoto":""},{"id":"0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab","name":"ПЫШНАЯ","x":3,"z":-5874,"y":36,"status":"active","photo":"https://i.imgur.com/oPQOqno.png","surfacePhoto":""},{"id":"959f43c6-70a6-42e1-99a5-d1904160b6ee","name":"ВОДНАЯ ГЛАДЬ","x":-3068,"z":-1420,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"30504f62-d912-4139-81b6-5b05fcc8b467","name":"АТЛАНТИДА","x":-2373,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"9b82ffa6-1be6-4447-9405-c218012f5bbd","name":"ПОРТОВАЯ","x":-1700,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"49da2206-f371-435a-a7ec-169dfb7292d4","name":"ИСПЫТАТЕЛЬНАЯ","x":-1000,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"259a2602-5f0b-48af-ba26-079d527a5639","name":"ДРЕВНИЙ ГОРОД","x":-282,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"de43b2c3-cd92-476e-a731-9e93836cc41c","name":"АМЕТИСТОВАЯ","x":41,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"be8dc49c-209c-4063-8b61-3e1ce1c0ff11","name":"ПРИЗМАРИНОВЫЙ ДВОРЕЦ","x":720,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"d16d5aaa-aee7-4552-ad9d-4a7c32e6e99c","name":"МАЯК","x":1091,"z":-1422,"y":29,"status":"active","photo":"","surfacePhoto":""},{"id":"6762c48c-70f6-41e2-be07-fe792a60a747","name":"КОРАБЛЕ-СТРОИТЕЛЬНАЯ","x":1293,"z":-1422,"y":23,"status":"active","photo":"","surfacePhoto":""},{"id":"cdd42b1a-d5a1-4e2a-a39b-bdb2cc7e056a","name":"АШЕРОНСКАЯ","x":-6132,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"7ba9d717-c900-4ee3-83d6-8c1bbb1baeec","name":"БЕРЁЗОВАЯ РОЩА","x":-5526,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"61e934d9-f1e4-4306-a6c4-8a00c849c774","name":"САВАННАЯ ДЕРЕВНЯ","x":-5127,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"c52adbe7-eb88-4c05-87ba-10786087685c","name":"ДЖУНГЛИ","x":-4527,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"54f2bf15-4455-4976-ac7d-be48b9457b23","name":"ПУСТЫННЫЙ ОСТРОВ","x":-3626,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"ad587961-c372-4c0a-8f2d-3f8f185d7c38","name":"ГАЛЕРЕЯ","x":-3017,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"5add5d50-f58c-44b8-97ba-c036f2c0b353","name":"АНГЕЛЬСКАЯ","x":-2658,"z":-5914,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","name":"РАДУЖНАЯ","x":-1330,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8","name":"ПЫШНАЯ","x":3,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"488171dd-aba7-486b-9833-661926284bf2","name":"САКУРА","x":718,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"4573606d-11a1-4c1a-a391-8c5b64d63eaf","name":"ПРИБРЕЖНАЯ","x":1327,"z":-5912,"y":26,"status":"active","photo":"","surfacePhoto":""},{"id":"d2a287dc-574f-4e4c-a592-8fb86e9ca37a","name":"СПОРТИВНАЯ","x":88,"z":811,"y":-34,"status":"active","photo":"","surfacePhoto":""},{"id":"ec26b2b3-c17b-4a2b-8cf4-af6372c158b1","name":"ВОДНИКИ","x":425,"z":811,"y":-34,"status":"active","photo":"","surfacePhoto":""},{"id":"408fcd7d-4334-4985-bb94-0f7f7de781a9","name":"ПРИБРЕЖНАЯ","x":1321,"z":-5912,"y":33,"status":"active","photo":"","surfacePhoto":""},{"id":"ce8b27db-1106-49af-be3f-c27314651ebc","name":"ОКЕАН","x":1321,"z":-5113,"y":33,"status":"active","photo":"","surfacePhoto":""},{"id":"87a05a59-e0f7-4dc0-a48c-d79b15aeaa56","name":"БЕРЁЗОВАЯ РОЩА","x":1323,"z":-4252,"y":33,"status":"active","photo":"","surfacePhoto":""},{"id":"bef1f694-66b9-4b24-ad9e-31fddeab6880","name":"ЕЛОВАЯ РОЩА","x":1322,"z":-3279,"y":33,"status":"active","photo":"","surfacePhoto":""},{"id":"b1a44d19-58ca-4740-939c-2ecc4d5e657a","name":"СКАЛИСТАЯ","x":1321,"z":-2806,"y":81,"status":"active","photo":"","surfacePhoto":""},{"id":"e5182945-00de-4870-ada9-032b0b0f6e69","name":"ПРИБРЕЖНАЯ","x":1321,"z":-1422,"y":81,"status":"active","photo":"","surfacePhoto":""},{"id":"68c884fb-af77-44d2-a5e7-a47086239988","name":"ЕЛИСЕЕВСКАЯ","x":-1396,"z":-5839,"y":-26,"status":"active","photo":"","surfacePhoto":""},{"id":"6bbd8759-7f2e-41d3-9a23-d8744f11f124","name":"ШУМКИНСКАЯ","x":-1396,"z":-4593,"y":-26,"status":"active","photo":"","surfacePhoto":""},{"id":"adc48e0b-6fe6-4bd1-bb57-9adef9061d57","name":"ГРИБНАЯ","x":-1396,"z":-3614,"y":-26,"status":"active","photo":"","surfacePhoto":""},{"id":"011f61d2-41fd-4325-a5ce-9f659afa63db","name":"ПЕРЛАМУТРОВАЯ (ЛЮМЬЕРА)","x":-1395,"z":-3107,"y":-25,"status":"construction","photo":"","surfacePhoto":""},{"id":"f9bb7a27-3507-4b49-8515-b7d49be105c0","name":"ДРЕВНЯЯ АРКА","x":-1395,"z":-1459,"y":-26,"status":"construction","photo":"","surfacePhoto":""},{"id":"d0e49d35-07da-4d02-9de4-75fc087c7186","name":"КОРАЛЛОВАЯ","x":-3070,"z":-5840,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"0d7fe8ee-a062-48c7-bc95-4e8a24577125","name":"ДВОРЕЦ СТРАЖЕЙ","x":-3070,"z":-4840,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"078ecbdb-ee9f-4e2e-90b4-3781aff63085","name":"ДВОРЕЦ","x":-3067,"z":-4018,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"b6c71a50-6f72-4f10-b420-5738208ae8e9","name":"ПЕЩЕРНАЯ ДЕРЕВНЯ","x":-3068,"z":-2440,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"ac7803a4-1649-4f0f-ae7d-b8a7766949e6","name":"ВОДНАЯ ГЛАДЬ","x":-3068,"z":-1420,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"7b576168-c964-41c9-a5bc-5d00937477e1","name":"ПЕСЧАНАЯ ДЕРЕВНЯ","x":-3066,"z":-860,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"52c7da04-a7ff-47e4-b243-10679404a708","name":"АКАЦИЕВАЯ ДЕРЕВНЯ","x":-3068,"z":-440,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"1c0539ee-c5a6-40e1-8221-843638f35e96","name":"ДУБОВАЯ ДЕРЕВНЯ","x":-3068,"z":650,"y":0,"status":"active","photo":"","surfacePhoto":""},{"id":"4ff80d5c-b768-40e6-8e4d-17d32a09fb34","name":"СТРАЖ","x":-2528,"z":-6075,"y":26,"status":"active","photo":"","surfacePhoto":""}],"lines":[{"id":"3eff3637-595a-4e56-bc6f-427ced25930f","name":"Первая","number":"1","color":"#eb5c68","stations":["aeb96c5c-3f7a-4068-8b42-314d0a4a9885","feb99cc4-a26a-4bf8-9c9b-05083b3c473a","2cc8b034-1293-422c-949f-64771541ff08","5f1685a1-93cd-4dda-a244-81c7237f7d04","1f9aa37b-9808-45c7-b117-c458f86d35b9","f8f15490-ec56-4d8b-b82e-46aecd7b93b4","c8d7060f-b835-418a-9339-b2eb7186cf8f","8c1e5ce3-4568-4c74-8ad3-017fa7b6b060","0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab"]},{"id":"51dcf5d9-6746-472a-96c3-d81751cda386","name":"Вторая","number":"2","color":"#21b58a","stations":["959f43c6-70a6-42e1-99a5-d1904160b6ee","30504f62-d912-4139-81b6-5b05fcc8b467","9b82ffa6-1be6-4447-9405-c218012f5bbd","49da2206-f371-435a-a7ec-169dfb7292d4","259a2602-5f0b-48af-ba26-079d527a5639","de43b2c3-cd92-476e-a731-9e93836cc41c","be8dc49c-209c-4063-8b61-3e1ce1c0ff11","d16d5aaa-aee7-4552-ad9d-4a7c32e6e99c","6762c48c-70f6-41e2-be07-fe792a60a747"]},{"id":"3d63a035-6b5f-4712-8cfb-f5484813ec56","name":"Третья","number":"3","color":"#3478eb","stations":["cdd42b1a-d5a1-4e2a-a39b-bdb2cc7e056a","7ba9d717-c900-4ee3-83d6-8c1bbb1baeec","61e934d9-f1e4-4306-a6c4-8a00c849c774","c52adbe7-eb88-4c05-87ba-10786087685c","54f2bf15-4455-4976-ac7d-be48b9457b23","ad587961-c372-4c0a-8f2d-3f8f185d7c38","5add5d50-f58c-44b8-97ba-c036f2c0b353","0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8","488171dd-aba7-486b-9833-661926284bf2","4573606d-11a1-4c1a-a391-8c5b64d63eaf"]},{"id":"b7f93880-50f2-49c5-af95-d085efe047f7","name":"Четвертая","number":"4","color":"#13a9bc","stations":["d2a287dc-574f-4e4c-a592-8fb86e9ca37a","ec26b2b3-c17b-4a2b-8cf4-af6372c158b1"]},{"id":"107d9b1d-2657-4b6c-b98b-1b3bb884f4f4","name":"Пятая","number":"5","color":"#a17b55","stations":["408fcd7d-4334-4985-bb94-0f7f7de781a9","ce8b27db-1106-49af-be3f-c27314651ebc","87a05a59-e0f7-4dc0-a48c-d79b15aeaa56","bef1f694-66b9-4b24-ad9e-31fddeab6880","b1a44d19-58ca-4740-939c-2ecc4d5e657a","e5182945-00de-4870-ada9-032b0b0f6e69"]},{"id":"bcdc3d73-cd55-4958-ab8c-01c176a7551a","name":"Шестая","number":"6","color":"#f0a13a","stations":["68c884fb-af77-44d2-a5e7-a47086239988","6bbd8759-7f2e-41d3-9a23-d8744f11f124","adc48e0b-6fe6-4bd1-bb57-9adef9061d57","011f61d2-41fd-4325-a5ce-9f659afa63db","f9bb7a27-3507-4b49-8515-b7d49be105c0"]},{"id":"b49f447b-5eb3-4ed7-a17b-9b03a30f1480","name":"Седьмая","number":"7","color":"#8e67e9","stations":["d0e49d35-07da-4d02-9de4-75fc087c7186","0d7fe8ee-a062-48c7-bc95-4e8a24577125","078ecbdb-ee9f-4e2e-90b4-3781aff63085","b6c71a50-6f72-4f10-b420-5738208ae8e9","ac7803a4-1649-4f0f-ae7d-b8a7766949e6","7b576168-c964-41c9-a5bc-5d00937477e1","52c7da04-a7ff-47e4-b243-10679404a708","1c0539ee-c5a6-40e1-8221-843638f35e96"]},{"id":"cca7a085-c83a-4646-9b94-e598f6352430","name":"Восьмая","number":"8","color":"#ffff00","stations":["4ff80d5c-b768-40e6-8e4d-17d32a09fb34"]}],"transfers":[{"a":"959f43c6-70a6-42e1-99a5-d1904160b6ee","b":"ac7803a4-1649-4f0f-ae7d-b8a7766949e6"},{"a":"408fcd7d-4334-4985-bb94-0f7f7de781a9","b":"4573606d-11a1-4c1a-a391-8c5b64d63eaf"},{"a":"ad587961-c372-4c0a-8f2d-3f8f185d7c38","b":"d0e49d35-07da-4d02-9de4-75fc087c7186"},{"a":"0beaa7db-b3cf-4e96-85d3-b4dff7f85fa9","b":"68c884fb-af77-44d2-a5e7-a47086239988"},{"a":"6762c48c-70f6-41e2-be07-fe792a60a747","b":"e5182945-00de-4870-ada9-032b0b0f6e69"},{"a":"aeb96c5c-3f7a-4068-8b42-314d0a4a9885","b":"d2a287dc-574f-4e4c-a592-8fb86e9ca37a"},{"a":"1f9aa37b-9808-45c7-b117-c458f86d35b9","b":"de43b2c3-cd92-476e-a731-9e93836cc41c"},{"a":"0e3a04f5-8e6e-4ff4-a179-d3b63ae9aaab","b":"3465a6fd-9ee2-4aa8-bcc3-fafebdbf76b8"}]},theme=browserTheme(),themeManual=false,mode="schematic",grid=false,selectedLine="all",selectedStation=null;
 const schemeStyle=()=>theme==='dark'?{bg:'#101720',grid:'#222e3d',gridMajor:'#35455b',text:'#f0f4fa',muted:'#a5b4c9',ring:'#e1e8f3',halo:'#101720',panel:'#192330'}:{bg:'#fbfcff',grid:'#e9edf4',gridMajor:'#d8dfe9',text:'#253044',muted:'#8995a8',ring:'#253044',halo:'#fbfcff',panel:'#ffffff'};
 const overlap=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
 const filename=()=>state.name.replace(/[\\/:*?"<>|]/g,'_').trim()||'metrocraft';
@@ -209,7 +275,6 @@ function createCamera(getView,paint){
    goal=dest;const start=performance.now();
    function tick(now){
      const t=Math.min(1,Math.max(0,(now-start)/duration)),e=1-(1-t)**3;
-     // Interpolate inverse scale so a fixed zoom anchor stays under the cursor.
      v.x=from.x+(dest.x-from.x)*e;v.y=from.y+(dest.y-from.y)*e;
      v.zoom=1/((1-e)/from.zoom+e/dest.zoom);
      if(t>=1){Object.assign(v,dest);goal=null;frame=0;paint();return}
@@ -254,7 +319,6 @@ function stationNameKey(name){return String(name??'').normalize('NFC').trim().re
 function stationLabelGroups(stations){
  const parent=new Map(stations.map(s=>[s.id,s.id])),byId=new Map(stations.map(s=>[s.id,s]));
  function root(id){let r=id;while(parent.get(r)!==r)r=parent.get(r);while(id!==r){const next=parent.get(id);parent.set(id,r);id=next}return r}
- // Only an explicit pedestrian transfer between identically named stations merges their label.
  for(const t of state.transfers||[]){
    const a=byId.get(t.a),b=byId.get(t.b);
    if(!a||!b||stationNameKey(a.name)!==stationNameKey(b.name))continue;
@@ -286,8 +350,6 @@ function spaceSchematicStations(stations,scale,w,h,left,top,usableW,usableH,expo
  const target=w<520?44:exported?60:56;
  const threshold=target*1.45;
  const byX=stations.slice().sort((a,b)=>a.x-b.x||a.z-b.z);
- // Only nearby pairs need an extra gap. A shared coordinate axis stays perfectly straight.
- // A constraint to the nearest preceding coordinate also satisfies more distant ones.
  for(let i=0;i<byX.length;i++){
    const a=byX[i];
    for(let j=i+1;j<byX.length;j++){
@@ -309,7 +371,6 @@ function spaceSchematicStations(stations,scale,w,h,left,top,usableW,usableH,expo
      }
      return p;
    }
-   // Fit the expanded network to the canvas, reducing long blank sections before local gaps.
    const budget=Math.max(1,available),minExtent=positions(0,target).at(-1);
    const gap=Math.min(target,minExtent>budget*.88?target*budget*.88/minExtent:target);
    let lo=0,hi=1,result=positions(1,gap);
@@ -322,8 +383,6 @@ function spaceSchematicStations(stations,scale,w,h,left,top,usableW,usableH,expo
  }
  const x=axis(xs,xPrev,usableW,w/2),z=axis(zs,zPrev,usableH,top+usableH/2);
  const points=new Map(stations.map(s=>[s.id,{x:x.get(s.x),y:z.get(s.z)}]));
- // Distinct stations with identical X/Z (for example, stacked platforms) need separate
- // clickable markers too. Keep their shared center, using a small schematic offset only.
  const groups=new Map();
  for(const s of stations){const key=JSON.stringify([s.x,s.z]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
  for(const group of groups.values()){
@@ -384,7 +443,6 @@ function routePath(pts,index,tracks){
  for(let i=0;i<pts.length-1;i++){
    const a=pts[i],b=pts[i+1];
    const first=segmentKnots(a,b,(index+i)%2),alt=segmentKnots(a,b,!(index+i)%2);
-   // Prefer the octilinear bend with less track overlap; both options preserve station positions.
    function score(knots){
      let cost=0;
      for(let j=0;j<knots.length-1;j++){
@@ -447,14 +505,12 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    if(!exported)parts.push('<path class="route-target" d="'+path+'" fill="none" stroke="transparent" stroke-width="20" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" pointer-events="stroke"/><title>'+esc(l.name)+'</title></g>');
  }
  const obstacles=[...points.values()].map(p=>({x:p.x-11,y:p.y-11,w:22,h:22}));
- // Draw a neutral double-stroke walking link, visually distinct from colored train routes.
  for(const t of state.transfers||[]){
    const a=points.get(t.a),b=points.get(t.b);if(!a||!b)continue;
    const lineRelevant=selectedLine==='all'||[t.a,t.b].some(id=>memberships(id).some(l=>l.id===selectedLine));
    const opacity=exported||lineRelevant?1:.24,dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy),mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2};
    const short=len<43,ux=len>0.01?dx/len:1,uy=len>0.01?dy/len:0,offset=short?25:0;
    const badge={x:mid.x-uy*offset,y:mid.y+ux*offset};
-   // Close (or coincident) platforms get an offset icon so the station markers stay clickable.
    const link='M'+a.x.toFixed(2)+' '+a.y.toFixed(2)+'L'+b.x.toFixed(2)+' '+b.y.toFixed(2);
    const branch='M'+mid.x.toFixed(2)+' '+mid.y.toFixed(2)+'L'+badge.x.toFixed(2)+' '+badge.y.toFixed(2);
    const key=esc(JSON.stringify([t.a,t.b]));
@@ -494,7 +550,6 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    else circ+='<circle class="station-ring" cx="'+p.x+'" cy="'+p.y+'" r="'+rr+'" stroke="'+color+'" stroke-width="3" fill="'+C.bg+'"/>';
    markers+='<g opacity="'+opacity+'" class="station-hit" '+(!exported?'tabindex="0" role="button" aria-label="'+esc(s.name)+'" ':'')+'data-status="'+(construction?'construction':'active')+'" data-map-station="'+esc(s.id)+'" data-transfer-source="'+focus+'">'+circ+'<circle cx="'+p.x+'" cy="'+p.y+'" r="14" fill="transparent"/><title>'+esc(s.name)+(construction?' (строится)':'')+' | X '+fmt(s.x)+'; Z '+fmt(s.z)+'</title></g>';
  }
- // Render a single label per named interchange, without merging any of the station markers.
  for(const group of stationLabelGroups(selected)){
    const shared=group.length>1,positions=group.map(s=>points.get(s.id));
    const p=shared?{x:positions.reduce((sum,q)=>sum+q.x,0)/positions.length,y:positions.reduce((sum,q)=>sum+q.y,0)/positions.length}:positions[0];
@@ -512,8 +567,6 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    const th=titleHeight+coordRows.length*coordStep;
    const nameWeight=interchange?700:600;
    const tw=Math.max(25,measure(n,fontSize,nameWeight,construction),...coordRows.map(r=>r.width))+5;
-   // A label should visually belong to its marker: internal straight runs prefer
-   // centered labels above/below (horizontal) or level side labels (vertical).
    let horizontal=0,vertical=0;
    for(const t of tracks){
      const aNear=Math.hypot(t.a.x-p.x,t.a.y-p.y)<.1,bNear=Math.hypot(t.b.x-p.x,t.b.y-p.y)<.1;
@@ -525,11 +578,9 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    const axis=shared?(spanX>spanY*1.25?'horizontal':spanY>spanX*1.25?'vertical':'mixed'):horizontal>=2&&!vertical?'horizontal':vertical>=2&&!horizontal?'vertical':'mixed';
    const candidates=[];
    function add(x,y,anchor='middle',extra=0){candidates.push({x,y,w:tw,h:th,anchor,extra})}
-   // First try close station labels, then progressively more distant callouts.
    function ring(gap){
      add(p.x+gap,p.y-th/2,'start',gap);add(p.x-tw-gap,p.y-th/2,'end',gap);
      add(p.x-tw/2,p.y-th-gap,'middle',gap);add(p.x-tw/2,p.y+gap,'middle',gap);
-     // A modest sideways offset clears a neighboring crossing without detaching the label.
      if(axis==='horizontal'||axis==='mixed')for(const shift of [-26,-13,13,26]){
        add(p.x-tw/2+shift,p.y-th-gap,'middle',gap+Math.abs(shift));
        add(p.x-tw/2+shift,p.y+gap,'middle',gap+Math.abs(shift));
@@ -553,7 +604,6 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    }
    [15,24,36,50,67,86,110,140,172].slice(0,exported?9:5).forEach(ring);
    let ranked=candidates.map(evaluate).sort((a,b)=>a.score-b.score),choice=ranked.find(q=>q.clear);
-   // In a crowded export, search other blank space inside the printable area, not over a route.
    if(!choice&&exported&&state.stations.length<=220){
      const free=[];const step=18;
      for(let y=minLabelY;y+th<=maxLabelY;y+=step)for(let x=8;x+tw<=w-8;x+=step){
@@ -564,7 +614,6 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    }
    if(!choice)choice=ranked[0];
    const box=choice.b;
-   // Keep the label inside the export even if no ideal position exists.
    if(exported&&choice.out){box.x=Math.max(7,Math.min(w-box.w-7,box.x));box.y=Math.max(minLabelY,Math.min(maxLabelY-box.h,box.y));choice=evaluate(box)}
    used.push({...box});
    const tx=box.anchor==='end'?box.x+box.w-2.5:box.anchor==='middle'?box.x+box.w/2:box.x+2.5;
@@ -574,8 +623,6 @@ function renderSVG(w,h,{exported=false,showGrid=grid,exportTheme=theme,includeLe
    const clickTarget=(activeMembers.length?activeMembers:group).slice().sort((a,b)=>Math.hypot(points.get(a.id).x-(box.x+box.w/2),points.get(a.id).y-(box.y+box.h/2))-Math.hypot(points.get(b.id).x-(box.x+box.w/2),points.get(b.id).y-(box.y+box.h/2)))[0];
    const sharedAttr=shared?' data-label-group="'+esc(JSON.stringify(group.map(st=>st.id).sort()))+'"':'';
    labels+='<g class="station-label" '+(!exported?'data-map-station="'+esc(clickTarget.id)+'"':'data-label-track-hits="'+choice.tracksHit+'"')+sharedAttr+' opacity="'+opacity+'">'+backplate+'<text x="'+tx.toFixed(2)+'" y="'+(box.y+titleHeight*.73).toFixed(2)+'" font-family="'+font+'" font-size="'+fontSize+'" font-weight="'+(interchange?700:600)+'" '+(construction?'font-style="italic"':'')+' fill="'+C.text+'" stroke="'+C.halo+'" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="'+box.anchor+'" pointer-events="'+(exported?'none':'all')+'">'+esc(n)+'</text>';
-   // A PNG retains the original coordinates of every platform below the single station name.
-   // The colored dot in each coordinate row matches that platform's line.
    coordRows.forEach((row,i)=>{
      const baseline=box.y+titleHeight+coordSize+i*coordStep;
      const start=box.anchor==='end'?box.x+box.w-row.width-2.5:box.anchor==='middle'?box.x+(box.w-row.width)/2:box.x+2.5;
@@ -599,28 +646,48 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
 (function viewerRuntime(){
  let viewport={w:1000,h:650,x:0,y:0,zoom:1},mapPointData=new Map(),drag=null,search='',toastTimer;
  const byId=id=>document.getElementById(id);
- const camera=createCamera(()=>viewport,()=>updateView());let pendingBubble=false,focusReturn=null,closingStation=null;
+ const camera=createCamera(()=>viewport,()=>updateView());let pendingBubble=false,focusReturn=null,closingStation=null,cardSizing={key:'',scale:1};
  function notify(msg){clearTimeout(toastTimer);byId('view-toast').textContent=msg;reveal(byId('view-toast'),true);toastTimer=setTimeout(()=>reveal(byId('view-toast'),false),3200)}
  function themeUI(){document.documentElement.dataset.theme=theme;byId('theme-toggle').innerHTML=ico(theme==='dark'?'sun':'moon');byId('theme-toggle').title=theme==='dark'?'Светлая тема':'Тёмная тема';document.querySelector('meta[name=theme-color]').content=theme==='dark'?'#171f2c':'#f4f5f8'}
  function setViewBox(){const {w,h,zoom,x,y}=viewport;byId('metro-map').setAttribute('viewBox',[x,y,w/zoom,h/zoom].join(' '));syncMapGrid(byId('metro-map'),viewport);byId('zoom-percent').textContent=Math.round(zoom*100)+'%'}
+ function layoutStationCard(sw,sh,refresh=false){
+   const panel=byId('station-card'),key=sw+'x'+sh+':'+(selectedStation||closingStation);
+   if(!refresh&&cardSizing.key===key)return cardSizing.scale;
+   const width=Math.max(120,Math.min(sw-24,sh<520?376:352));
+   const budget=Math.max(60,sh-64);
+   panel.style.setProperty('--card-width',width+'px');
+   panel.classList.toggle('card-compact',sh<510);
+   let hero=Math.min(215,Math.max(104,Math.round(sh*.30)));
+   function setHero(h){hero=h;panel.style.setProperty('--hero-height',h+'px');panel.style.setProperty('--hero-top',Math.max(43,h-(panel.classList.contains('card-compact')?64:78))+'px')}
+   setHero(hero);
+   if(panel.offsetHeight>budget&&panel.classList.contains('has-photo'))setHero(Math.max(100,hero-(panel.offsetHeight-budget)));
+   if(panel.offsetHeight>budget&&!panel.classList.contains('card-compact')){
+     panel.classList.add('card-compact');setHero(hero);
+     if(panel.offsetHeight>budget&&panel.classList.contains('has-photo'))setHero(Math.max(98,hero-(panel.offsetHeight-budget)));
+   }
+   if(panel.offsetHeight>budget&&panel.classList.contains('has-photo'))setHero(Math.max(84,hero-(panel.offsetHeight-budget)));
+   const scale=Math.min(1,budget/Math.max(1,panel.offsetHeight),(sw-24)/Math.max(1,panel.offsetWidth));
+   const fit=Math.max(.08,scale);
+   panel.style.setProperty('--card-fit-scale',String(fit));
+   panel.style.setProperty('--card-fit-start',String(fit*.96));
+   panel.classList.toggle('card-scaled',fit<.999);
+   cardSizing={key,scale:fit};return fit;
+ }
  function positionCard(ensureRoom=false,centerStation=false){
    const panel=byId('station-card'),p=mapPointData.get(selectedStation||closingStation);if(panel.hidden||!p)return;
    const surface=byId('map-surface'),svg=byId('metro-map'),rect=surface.getBoundingClientRect();
    const sw=surface.clientWidth,sh=surface.clientHeight;if(!sw||!sh)return;
    const margin=12,gap=18;
-   const heightBudget=sh>=620?Math.floor(sh*.64)-margin-gap-8:Math.min(sh-2*margin-gap-14,Math.floor(sh*.77)-margin-gap);
-   panel.style.setProperty('--card-max-height',Math.max(112,Math.min(432,heightBudget))+'px');
+   const fitScale=layoutStationCard(sw,sh,ensureRoom||centerStation);
    function projected(){const pt=svg.createSVGPoint();pt.x=p.x;pt.y=p.y;const matrix=svg.getScreenCTM();if(!matrix)return null;const point=pt.matrixTransform(matrix);return {x:point.x-rect.left-surface.clientLeft,y:point.y-rect.top-surface.clientTop}}
    let screen=projected();if(!screen)return;
-   const pw=panel.offsetWidth,ph=panel.offsetHeight;
+   const pw=panel.offsetWidth*fitScale,ph=panel.offsetHeight*fitScale;
    if(centerStation){
-     // Exact horizontal center; only lower the marker a little if a tall photo card needs room.
      const targetY=Math.min(sh-margin-14,Math.max(sh*.5,ph+gap+margin+6));
      pendingBubble=true;panel.style.visibility='hidden';
      camera.move(stationFocusTarget(viewport,p,.5,targetY/sh),405);return;
    }
    if(ensureRoom){
-     // Shift the view only as much as necessary to leave room above the clicked station.
      const targetX=Math.max(margin+23,Math.min(sw-margin-23,screen.x));
      const low=Math.min(sh-margin-13,margin+ph+gap+8),high=sh-margin-14;
      const targetY=Math.max(low,Math.min(high,screen.y));
@@ -631,7 +698,6 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
        camera.move({x:viewport.x-(targetX-screen.x)/scale,y:viewport.y-(targetY-screen.y)/scale},320);return;
      }
    }
-   // When the user pans a selected station beyond the viewport, hide until it returns.
    if(pendingBubble&&camera.moving()){panel.style.visibility='hidden';return}
    if(screen.x<0||screen.x>sw||screen.y<0||screen.y>sh){panel.style.visibility='hidden';return}
    if(pendingBubble){pendingBubble=false;reveal(panel,true)}
@@ -641,7 +707,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    top=Math.max(margin,Math.min(sh-ph-margin,top));
    const left=Math.max(margin,Math.min(sw-pw-margin,screen.x-pw/2));
    panel.style.left=left+'px';panel.style.top=top+'px';
-   panel.style.setProperty('--tail-x',Math.max(13,Math.min(pw-13,screen.x-left))+'px');
+   panel.style.setProperty('--tail-x',Math.max(13,Math.min(panel.offsetWidth-13,(screen.x-left)/fitScale))+'px');
    panel.classList.toggle('bubble-below',below);
  }
  function updateView(){setViewBox();positionCard()}
@@ -668,7 +734,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    if(hadStation)camera.cancel();
    if(hadStation)closingStation=panel.hidden||panel.style.visibility==='hidden'?null:selectedStation;
    focusReturn=null;selectedStation=null;pendingBubble=false;if(clearFilter)selectedLine='all';
-   reveal(panel,false,()=>{closingStation=null;byId('station-card-body').replaceChildren();byId('card-photo').replaceChildren();byId('card-photo').hidden=true;byId('card-photo-error').hidden=true;panel.classList.remove('has-photo')});
+   reveal(panel,false,()=>{closingStation=null;cardSizing.key='';byId('station-card-body').replaceChildren();byId('card-photo').replaceChildren();byId('card-photo').hidden=true;byId('card-photo-error').hidden=true;byId('card-photo-label').hidden=true;delete panel.dataset.photoView;panel.classList.remove('has-photo')});
    lineUI();draw();if(restore&&target)camera.move(target,385);
  }
  function selectViewerLine(id){
@@ -681,36 +747,63 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    byId('card-name').textContent=s.name;byId('card-name').title=s.name;
    byId('card-status').textContent=isConstruction(s)?'Строится':isInterchange(s.id)?'Пересадочная станция':'Действующая станция';
    byId('card-status').className='viewer-station-status '+(isConstruction(s)?'building':'');
-   body.innerHTML='<div class="viewer-coords"><div class="coord-grid" aria-label="Координаты станции" style="grid-template-columns:repeat('+coord.length+',minmax(0,1fr))">'+coord.map(([key,val])=>'<div class="coord-tile"><span>'+esc(key)+'</span><strong title="'+esc(fmt(val))+'">'+esc(fmt(val))+'</strong></div>').join('')+'</div><div class="station-card-actions"><button class="btn primary teleport-btn" id="teleport-station">'+ico('teleport')+' Телепортироваться</button><button class="icon-btn coordinate-copy" id="copy-coords" title="Копировать координаты" aria-label="Копировать координаты">'+ico('copy')+'</button></div>'+(s.y==null?'<p class="teleport-hint">Высота не указана, используется текущая (~).</p>':'')+'<input class="teleport-manual" id="teleport-manual" aria-label="Команда для копирования" readonly hidden></div>'+(ls.length?'<div class="card-section-title">Линии</div><div class="viewer-line-chips">'+ls.map(l=>'<span class="viewer-line-chip"><span class="chip-dot" style="background:'+l.color+'">'+esc(l.number||'•')+'</span><span>'+esc(l.name)+'</span></span>').join('')+'</div>':'');
+   const coordinates=coord.map(([,v])=>String(v)).join(' ');
+   body.innerHTML='<div class="viewer-coords"><button type="button" id="station-coordinates" class="coord-grid" title="Копировать координаты" aria-label="Копировать координаты: '+esc(coordinates)+'" style="grid-template-columns:repeat('+coord.length+',minmax(0,1fr))">'+coord.map(([key,val])=>'<span class="coord-tile"><span>'+esc(key)+'</span><strong>'+esc(fmt(val))+'</strong></span>').join('')+'</button><div class="station-card-actions"><button type="button" class="btn primary teleport-btn" id="teleport-station">'+ico('teleport')+' Телепортироваться</button><button type="button" class="icon-btn photo-toggle" id="card-photo-toggle" title="Показать выход на поверхность" aria-label="Переключить фото станции и поверхности" aria-pressed="false" hidden>'+ico('layers')+'</button></div>'+(s.y==null?'<p class="teleport-hint">Высота не указана, используется текущая (~).</p>':'')+'<input class="teleport-manual" id="teleport-manual" aria-label="Координаты или команда для копирования" readonly hidden></div>';
+   function pagedSection(title,items,pageSize,sectionClass,listClass,renderItem,bindItems){
+     if(!items.length)return;
+     const section=document.createElement('section');section.className=sectionClass;body.append(section);let page=0;
+     const pages=Math.ceil(items.length/pageSize);
+     function drawPage(){
+       const paging=pages>1?'<span class="card-section-pager"><button type="button" data-card-prev class="card-page-btn" aria-label="Предыдущие: '+title+'" '+(page===0?'disabled':'')+'>'+ico('chevron-left')+'</button><span>'+(page+1)+' / '+pages+'</span><button type="button" data-card-next class="card-page-btn" aria-label="Следующие: '+title+'" '+(page===pages-1?'disabled':'')+'>'+ico('chevron-right')+'</button></span>':'';
+       section.innerHTML='<div class="card-section-head"><div class="card-section-title">'+title+'</div>'+paging+'</div><div class="'+listClass+'">'+items.slice(page*pageSize,(page+1)*pageSize).map(renderItem).join('')+'</div>';
+       const prev=section.querySelector('[data-card-prev]'),next=section.querySelector('[data-card-next]');
+       if(prev)prev.onclick=()=>{if(page>0){page--;drawPage();positionCard(true)}};
+       if(next)next.onclick=()=>{if(page<pages-1){page++;drawPage();positionCard(true)}};
+       bindItems?.(section);
+     }
+     drawPage();
+   }
+   pagedSection('Линии',ls,3,'viewer-lines-section','viewer-line-chips',l=>'<span class="viewer-line-chip" title="'+esc(l.name)+'"><span class="chip-dot" style="background:'+l.color+'">'+esc(l.number||'•')+'</span><span>'+esc(l.name)+'</span></span>');
    const partners=transferPartners(s.id);
-   if(partners.length)body.insertAdjacentHTML('beforeend','<div class="viewer-transfer-section"><div class="card-section-title">Переходы</div><div class="transfer-list">'+partners.map(other=>'<button type="button" class="transfer-row viewer-transfer-link" data-view-transfer="'+esc(other)+'" title="Перейти к станции '+esc(station(other)?.name)+'">'+transferRowInfo(other)+ico('chevron-right')+'</button>').join('')+'</div></div>');
-   body.querySelectorAll('[data-view-transfer]').forEach(b=>b.onclick=()=>selectStation(b.dataset.viewTransfer));
-   const url=safePhotoURL(s.photo),photo=byId('card-photo'),photoError=byId('card-photo-error');
-   photo.replaceChildren();photo.hidden=!url;photoError.hidden=true;panel.classList.toggle('has-photo',Boolean(url));
-   if(url){
-     const img=document.createElement('img');img.alt='Фото станции «'+s.name+'»';img.loading='eager';img.decoding='async';img.referrerPolicy='no-referrer';
+   pagedSection('Переходы',partners,2,'viewer-transfer-section','transfer-list',other=>'<button type="button" class="transfer-row viewer-transfer-link" data-view-transfer="'+esc(other)+'" title="Перейти к станции '+esc(station(other)?.name)+'">'+transferRowInfo(other)+ico('chevron-right')+'</button>',section=>section.querySelectorAll('[data-view-transfer]').forEach(b=>b.onclick=()=>selectStation(b.dataset.viewTransfer)));
+   const photos=[{kind:'station',url:safePhotoURL(s.photo),label:'Станция'},{kind:'surface',url:safePhotoURL(s.surfacePhoto),label:'Поверхность'}].filter(p=>p.url);
+   const photo=byId('card-photo'),photoError=byId('card-photo-error'),photoLabel=byId('card-photo-label'),photoToggle=byId('card-photo-toggle');
+   let activePhoto=photos[0]?.kind||'';
+   photo.replaceChildren();photo.hidden=!photos.length;photoError.hidden=true;panel.classList.toggle('has-photo',Boolean(photos.length));
+   photoToggle.hidden=photos.length<2;
+   function updateGallery(next=activePhoto,refresh=false){
+     if(!photos.some(p=>p.kind===next)&&photos.length)return;
+     const wasError=photoError.hidden;activePhoto=next;const current=photos.find(p=>p.kind===activePhoto);
+     for(const entry of photos){entry.img?.classList.toggle('is-active',entry===current);entry.img?.setAttribute('aria-hidden',String(entry!==current))}
+     photoError.hidden=!current?.failed;photoLabel.hidden=photos.length<2&&current?.kind!=='surface';
+     photoLabel.textContent=current?.label||'';
+     photoToggle.setAttribute('aria-pressed',String(activePhoto==='surface'));
+     photoToggle.title=activePhoto==='surface'?'Показать станцию внутри':'Показать выход на поверхность';
+     panel.dataset.photoView=activePhoto;if(refresh&&wasError!==photoError.hidden)positionCard(true);
+   }
+   for(const entry of photos){
+     const img=document.createElement('img');entry.img=img;img.className='photo-layer '+entry.kind+'-layer';img.alt=(entry.kind==='surface'?'Выход на поверхность: ':'Фото станции: ')+s.name;img.loading='eager';img.decoding='async';img.referrerPolicy='no-referrer';
      img.addEventListener('load',()=>{if(img.isConnected&&selectedStation===s.id)img.classList.add('is-loaded')},{once:true});
-     img.addEventListener('error',()=>{
-       if(!img.isConnected||selectedStation!==s.id)return;
-       photo.replaceChildren();photo.hidden=true;panel.classList.remove('has-photo');photoError.hidden=false;positionCard();
-     },{once:true});
-     photo.append(img);img.src=url;
+     img.addEventListener('error',()=>{if(!img.isConnected||selectedStation!==s.id)return;entry.failed=true;if(entry.kind===activePhoto){photoError.hidden=false;if(photos.length===1){photo.hidden=true;photoLabel.hidden=true;panel.classList.remove('has-photo')}positionCard(true)}},{once:true});
+     photo.append(img);img.src=entry.url;
      if(img.complete&&img.naturalWidth)img.classList.add('is-loaded');
    }
+   photoToggle.onclick=()=>updateGallery(activePhoto==='surface'?'station':'surface',true);updateGallery();
    const teleport='/tp @s '+[s.x,s.y==null?'~':s.y,s.z].join(' ');
    async function copyValue(value,success){
      let ok=false;
      try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value);ok=true}}catch{}
      if(!ok){const el=document.createElement('textarea');el.value=value;el.style.position='fixed';el.style.opacity='0';document.body.append(el);el.select();try{ok=document.execCommand('copy')}catch{}el.remove()}
      const manual=byId('teleport-manual');if(selectedStation!==s.id||!manual)return ok;
-     if(ok){notify(success);manual.hidden=true}
+     if(ok){notify(success);if(!manual.hidden){manual.hidden=true;positionCard(true)}}
      else{manual.value=value;manual.hidden=false;manual.focus();manual.select();notify('Выделено для ручного копирования');positionCard(true)}
      return ok;
    }
    byId('teleport-station').title=teleport;
    byId('teleport-station').onclick=async()=>{const button=byId('teleport-station');if(await copyValue(teleport,'Команда телепортации скопирована')){button.innerHTML=ico('check')+' Скопировано';setTimeout(()=>{if(button.isConnected)button.innerHTML=ico('teleport')+' Телепортироваться'},1500)}};
-   byId('copy-coords').onclick=()=>copyValue(coord.map(([,v])=>String(v)).join(' '),'Координаты скопированы');
-   panel.querySelector('.viewer-card-inner').scrollTop=0;pendingBubble=false;reveal(panel,true);positionCard(true,true);
+   const coordinateButton=byId('station-coordinates');let copyFeedback;
+   coordinateButton.onclick=async()=>{if(await copyValue(coordinates,'Координаты скопированы')&&coordinateButton.isConnected){clearTimeout(copyFeedback);coordinateButton.classList.add('is-copied');copyFeedback=setTimeout(()=>coordinateButton.classList.remove('is-copied'),1400)}};
+   cardSizing.key='';pendingBubble=false;reveal(panel,true);positionCard(true,true);
  }
  function selectStation(id){const s=station(id);if(!s)return;
    if(selectedStation===id){closeCard();return}
@@ -726,7 +819,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
  byId('theme-toggle').onclick=()=>{themeManual=true;theme=theme==='dark'?'light':'dark';updateControls();draw()};
  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;updateControls();draw()});
  byId('grid-toggle').onclick=()=>{grid=!grid;updateControls();draw()};
- byId('zoom-in').onclick=()=>zoom(1.25);byId('zoom-out').onclick=()=>zoom(.8);byId('fit-map').onclick=()=>{closeCard({clearFilter:true,restore:false});fit()};byId('card-close').onclick=()=>closeCard();
+ byId('zoom-in').onclick=()=>zoom(1.25);byId('zoom-out').onclick=()=>zoom(.8);byId('fit-map').onclick=()=>{closeCard({clearFilter:true,restore:false});fit()};
  byId('viewer-nav-toggle').onclick=()=>{
    const layout=byId('viewer-workspace'),sidebar=layout.querySelector('.viewer-sidebar'),button=byId('viewer-nav-toggle');
    const opening=layout.classList.contains('viewer-nav-hidden')||sidebar.classList.contains('motion-out');
