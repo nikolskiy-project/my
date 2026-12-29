@@ -275,8 +275,8 @@ function syncMapGrid(svg,v){
  if(y>=box.y&&y<=box.y+box.h)d+='M'+box.x+' '+y+'H'+(box.x+box.w);
  axes.setAttribute('d',d)}
 }
-function stationFocusTarget(view,p,fx=.5,fy=.5){
- const zoom=Math.max(view.zoom,Math.min(1.15,view.zoom*1.15));
+function stationFocusTarget(view,p,fx=.5,fy=.5,targetZoom=view.zoom*1.18){
+ const zoom=Math.max(.4,Math.min(8,targetZoom));
  return {x:p.x-fx*view.w/zoom,y:p.y-fy*view.h/zoom,zoom};
 }
 function lineFocusTarget(view,points,line){
@@ -713,7 +713,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    panel.classList.toggle('card-scaled',fit<.999);
    cardSizing={key,scale:fit,width:panel.offsetWidth,height:panel.offsetHeight};return fit;
  }
- function positionCard(ensureRoom=false,centerStation=false){
+ function positionCard(ensureRoom=false,centerStation=false,focusZoom=null){
    const panel=byId('station-card'),p=mapPointData.get(selectedStation);if(panel.hidden||closingStation||!p)return;
    if(pendingBubble&&camera.moving()&&!ensureRoom&&!centerStation)return;
    const sw=viewport.w,sh=viewport.h;if(!sw||!sh)return;
@@ -722,9 +722,9 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    const screen={x:(p.x-viewport.x)*viewport.zoom,y:(p.y-viewport.y)*viewport.zoom};
    if(centerStation||(ensureRoom&&pendingBubble)){
      const targetY=Math.min(sh-margin-14,Math.max(sh*.5,ph+gap+margin+6));
-     const base=pendingBubble?{...viewport,...camera.destination()}:viewport;
+     const zoom=focusZoom??camera.destination().zoom;
      pendingBubble=true;panel.style.visibility='hidden';
-     camera.move(stationFocusTarget(base,p,.5,targetY/sh),230);return;
+     camera.move(stationFocusTarget(viewport,p,.5,targetY/sh,zoom),230);return;
    }
    if(ensureRoom){
      const targetX=Math.max(margin+23,Math.min(sw-margin-23,screen.x));
@@ -750,7 +750,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
  function draw(){const {w,h}=viewport,r=renderSVG(w,h);mapPointData=r.points;replaceMapContent(byId('metro-map'),r.body);updateView();byId('map-scale').textContent=r.schematic?'Расстояния на схеме условные':grid?'Сетка: '+fmt(r.step)+' бл.':'Координатная сетка скрыта'}
  function fit(){camera.move({x:0,y:0,zoom:1},235)}
  function zoom(factor,fx=.5,fy=.5){if(!closingStation)camera.zoom(factor,fx,fy)}
- function resize(){const r=byId('map-holder').getBoundingClientRect();if(r.width<1||r.height<1)return;const w=Math.round(r.width),h=Math.round(r.height);if(w===viewport.w&&h===viewport.h)return;camera.cancel();viewport={w,h,x:0,y:0,zoom:1};focusReturn=selectedStation?cameraSnapshot(viewport):null;lineReturn=selectedLine!=='all'?cameraSnapshot(viewport):null;draw();if(selectedStation)positionCard(true,true);else if(selectedLine!=='all'){const target=lineFocusTarget(viewport,mapPointData,state.lines.find(l=>l.id===selectedLine));if(target)camera.move(target,0)}}
+ function resize(){const r=byId('map-holder').getBoundingClientRect();if(r.width<1||r.height<1)return;const w=Math.round(r.width),h=Math.round(r.height);if(w===viewport.w&&h===viewport.h)return;camera.cancel();viewport={w,h,x:0,y:0,zoom:1};focusReturn=selectedStation?cameraSnapshot(viewport):null;lineReturn=selectedLine!=='all'?cameraSnapshot(viewport):null;draw();if(selectedStation)positionCard(true,true,viewport.zoom*1.18);else if(selectedLine!=='all'){const target=lineFocusTarget(viewport,mapPointData,state.lines.find(l=>l.id===selectedLine));if(target)camera.move(target,0)}}
  function lineUI(){
    const active=state.lines.find(l=>l.id===selectedLine);
    byId('view-lines').innerHTML='<div class="line-row all '+(selectedLine==='all'?'selected':'')+'"><button class="line-select" data-view-line="all" aria-pressed="'+(selectedLine==='all')+'"><span class="line-badge all-badge">'+ico('layers')+'</span><span class="line-info"><strong>Все линии</strong></span></button></div>'+state.lines.map(l=>'<div class="line-row '+(selectedLine===l.id?'selected':'')+'"><button class="line-select" data-view-line="'+esc(l.id)+'" aria-pressed="'+(selectedLine===l.id)+'"><span class="line-badge" style="background:'+l.color+'">'+esc(l.number||'•')+'</span><span class="line-info"><strong>'+esc(l.name)+'</strong><small>'+l.stations.length+' ст.</small></span></button></div>').join('');
@@ -802,7 +802,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
      showMapOnSmallScreen(byId('map-surface'));
    });
  }
- function showCard(s){
+ function showCard(s,focusZoom){
    const panel=byId('station-card'),body=byId('station-card-body'),ls=memberships(s.id);
    const coord=s.y==null?[['X',s.x],['Z',s.z]]:[['X',s.x],['Y',s.y],['Z',s.z]];
    byId('card-name').textContent=s.name;byId('card-name').title=s.name;
@@ -863,7 +863,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    byId('teleport-station').onclick=async()=>{const button=byId('teleport-station');if(await copyValue(teleport,'Команда телепортации скопирована')){button.innerHTML=ico('check')+' Скопировано';setTimeout(()=>{if(button.isConnected)button.innerHTML=ico('teleport')+' Телепортироваться'},1500)}};
    const coordinateButton=byId('station-coordinates');let copyFeedback;
    coordinateButton.onclick=async()=>{if(await copyValue(coordinates,'Координаты скопированы')&&coordinateButton.isConnected){clearTimeout(copyFeedback);coordinateButton.classList.add('is-copied');copyFeedback=setTimeout(()=>coordinateButton.classList.remove('is-copied'),1400)}};
-   cardSizing.key='';pendingBubble=false;clearTimeout(panel.motionTimer);panel.hidden=false;panel.inert=true;panel.classList.remove('motion-out','motion-in');panel.style.visibility='hidden';positionCard(true,true);
+   cardSizing.key='';pendingBubble=false;clearTimeout(panel.motionTimer);panel.hidden=false;panel.inert=true;panel.classList.remove('motion-out','motion-in');panel.style.visibility='hidden';positionCard(true,true,focusZoom);
  }
  function selectStation(id){const s=station(id);if(!s)return;
    if(selectedStation===id&&!closingStation){closeCard();return}
@@ -872,7 +872,7 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
    hideCardThen(()=>{
      focusReturn=target;
      if(filterLineForStation(selectedLine,id)!==selectedLine){selectedLine='all';focusReturn=lineReturn||focusReturn;lineReturn=null}
-     selectedStation=id;lineUI();draw();showCard(s);showMapOnSmallScreen(byId('map-surface'));
+     selectedStation=id;lineUI();draw();showCard(s,target.zoom*1.18);showMapOnSmallScreen(byId('map-surface'));
    });
  }
  function updateControls(){themeUI();document.querySelectorAll('[data-mode]').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});byId('grid-toggle').classList.toggle('active',grid);byId('grid-toggle').setAttribute('aria-pressed',String(grid))}
